@@ -1,6 +1,6 @@
 {
   "index": {
-    "layer": 225,
+    "layer": 238,
     "categories": [
       {
         "name": "constructor",
@@ -36,6 +36,7 @@
           "account.savedRingtones",
           "account.savedRingtonesNotModified",
           "account.sentEmailCode",
+          "account.simBindState",
           "account.takeout",
           "account.themes",
           "account.themesNotModified",
@@ -43,6 +44,8 @@
           "account.wallPapers",
           "account.wallPapersNotModified",
           "account.webAuthorizations",
+          "account.webBrowserSettings",
+          "account.webBrowserSettingsNotModified",
           "accountDaysTTL",
           "aiComposeTone",
           "aiComposeToneDefault",
@@ -69,6 +72,7 @@
           "auth.codeTypeMissedCall",
           "auth.codeTypeSms",
           "auth.exportedAuthorization",
+          "auth.firebasePnvIntent",
           "auth.loggedOut",
           "auth.loginToken",
           "auth.loginTokenMigrateTo",
@@ -125,12 +129,15 @@
           "botInlineMessageMediaInvoice",
           "botInlineMessageMediaVenue",
           "botInlineMessageMediaWebPage",
+          "botInlineMessageRichMessage",
           "botInlineMessageText",
+          "botInlineMessageWidget",
           "botInlineResult",
           "botMenuButton",
           "botMenuButtonCommands",
           "botMenuButtonDefault",
           "botPreviewMedia",
+          "botProfileWidget",
           "botVerification",
           "botVerifierSettings",
           "bots.accessSettings",
@@ -152,6 +159,12 @@
           "businessRecipients",
           "businessWeeklyOpen",
           "businessWorkHours",
+          "buttonTypeDefault",
+          "buttonTypeRequestGeoLocation",
+          "buttonTypeRequestPeer",
+          "buttonTypeRequestPhone",
+          "buttonTypeRequestPoll",
+          "buttonTypeSimpleWebView",
           "cdnConfig",
           "cdnPublicKey",
           "channel",
@@ -269,6 +282,13 @@
           "chatlists.exportedChatlistInvite",
           "chatlists.exportedInvites",
           "codeSettings",
+          "communities.participantJoinedChats",
+          "communities.peerLinkRequests",
+          "community",
+          "communityForbidden",
+          "communityFull",
+          "communityPeer",
+          "communityPeerRequest",
           "config",
           "connectedBot",
           "connectedBotStarRef",
@@ -288,16 +308,19 @@
           "contacts.topPeers",
           "contacts.topPeersDisabled",
           "contacts.topPeersNotModified",
+          "currencyRate",
           "dataJSON",
           "dcOption",
           "defaultHistoryTTL",
           "dialog",
+          "dialogCommunity",
           "dialogFilter",
           "dialogFilterChatlist",
           "dialogFilterDefault",
           "dialogFilterSuggested",
           "dialogFolder",
           "dialogPeer",
+          "dialogPeerCommunity",
           "dialogPeerFolder",
           "disallowedGiftsSettings",
           "document",
@@ -340,12 +363,30 @@
           "encryptedFileEmpty",
           "encryptedMessage",
           "encryptedMessageService",
+          "ephemeral.welcomeMessages",
+          "ephemeral.welcomeMessagesNotModified",
+          "ephemeralMessage",
           "error",
           "exportedChatlistInvite",
           "exportedContactToken",
           "exportedMessageLink",
+          "exportedNoPaidMessagesToken",
           "exportedStoryLink",
           "factCheck",
+          "feed.feedMessages",
+          "feed.feedMessagesNotModified",
+          "feed.forYouFeed",
+          "feed.hiddenChannel",
+          "feed.hiddenChannels",
+          "feed.interestCategories",
+          "feed.interestCategoriesNotModified",
+          "feed.interestCategory",
+          "feedItemInterestCategories",
+          "feedItemMessage",
+          "feedItemMessageGroup",
+          "feedPosition",
+          "feedSettings",
+          "feedSourcesSettings",
           "fileHash",
           "folder",
           "folderPeer",
@@ -401,14 +442,26 @@
           "importedContact",
           "inlineBotSwitchPM",
           "inlineBotWebView",
+          "inlineButtonTypeBuy",
+          "inlineButtonTypeCallback",
+          "inlineButtonTypeCopy",
+          "inlineButtonTypeDisabled",
+          "inlineButtonTypeGame",
+          "inlineButtonTypeSwitchInline",
+          "inlineButtonTypeUrl",
+          "inlineButtonTypeUrlAuth",
+          "inlineButtonTypeUserProfile",
+          "inlineButtonTypeWebView",
           "inlineQueryPeerTypeBotPM",
           "inlineQueryPeerTypeBroadcast",
           "inlineQueryPeerTypeChat",
           "inlineQueryPeerTypeMegagroup",
           "inlineQueryPeerTypePM",
           "inlineQueryPeerTypeSameBotPM",
+          "inputAiComposeStyle",
           "inputAiComposeToneDefault",
           "inputAiComposeToneID",
+          "inputAiComposeToneSingleUse",
           "inputAiComposeToneSlug",
           "inputAppEvent",
           "inputBotAppID",
@@ -422,7 +475,10 @@
           "inputBotInlineMessageMediaInvoice",
           "inputBotInlineMessageMediaVenue",
           "inputBotInlineMessageMediaWebPage",
+          "inputBotInlineMessageRichMessage",
           "inputBotInlineMessageText",
+          "inputBotInlineMessageWidget",
+          "inputBotInlineMessageWidgetId",
           "inputBotInlineResult",
           "inputBotInlineResultDocument",
           "inputBotInlineResultGame",
@@ -433,6 +489,7 @@
           "inputBusinessGreetingMessage",
           "inputBusinessIntro",
           "inputBusinessRecipients",
+          "inputButtonTypeRequestPeer",
           "inputChannel",
           "inputChannelEmpty",
           "inputChannelFromMessage",
@@ -449,6 +506,7 @@
           "inputCollectiblePhone",
           "inputCollectibleUsername",
           "inputDialogPeer",
+          "inputDialogPeerCommunity",
           "inputDialogPeerFolder",
           "inputDocument",
           "inputDocumentEmpty",
@@ -460,6 +518,9 @@
           "inputEncryptedFileEmpty",
           "inputEncryptedFileLocation",
           "inputEncryptedFileUploaded",
+          "inputFeedEvent",
+          "inputFeedPost",
+          "inputFeedPostText",
           "inputFile",
           "inputFileBig",
           "inputFileLocation",
@@ -473,6 +534,8 @@
           "inputGroupCallInviteMessage",
           "inputGroupCallSlug",
           "inputGroupCallStream",
+          "inputInlineButtonTypeUrlAuth",
+          "inputInlineButtonTypeUserProfile",
           "inputInvoiceBusinessBotTransferStars",
           "inputInvoiceChatInviteSubscription",
           "inputInvoiceMessage",
@@ -488,9 +551,6 @@
           "inputInvoiceStarGiftTransfer",
           "inputInvoiceStarGiftUpgrade",
           "inputInvoiceStars",
-          "inputKeyboardButtonRequestPeer",
-          "inputKeyboardButtonUrlAuth",
-          "inputKeyboardButtonUserProfile",
           "inputMediaAreaChannelPost",
           "inputMediaAreaVenue",
           "inputMediaContact",
@@ -513,6 +573,8 @@
           "inputMediaUploadedPhoto",
           "inputMediaVenue",
           "inputMediaWebPage",
+          "inputMediaWidget",
+          "inputMediaWidgetId",
           "inputMessageCallbackQuery",
           "inputMessageEntityMentionName",
           "inputMessageID",
@@ -539,9 +601,11 @@
           "inputMessagesFilterVoice",
           "inputNotifyBroadcasts",
           "inputNotifyChats",
+          "inputNotifyCommunity",
           "inputNotifyForumTopic",
           "inputNotifyPeer",
           "inputNotifyUsers",
+          "inputPageBlockMap",
           "inputPasskeyCredentialPublicKey",
           "inputPasskeyResponseLogin",
           "inputPasskeyResponseRegister",
@@ -594,6 +658,7 @@
           "inputPrivacyValueDisallowUsers",
           "inputQuickReplyShortcut",
           "inputQuickReplyShortcutId",
+          "inputReplyToEphemeralMessage",
           "inputReplyToMessage",
           "inputReplyToMonoForum",
           "inputReplyToStory",
@@ -607,6 +672,11 @@
           "inputReportReasonPornography",
           "inputReportReasonSpam",
           "inputReportReasonViolence",
+          "inputRichFileDocument",
+          "inputRichFilePhoto",
+          "inputRichMessage",
+          "inputRichMessageHTML",
+          "inputRichMessageMarkdown",
           "inputSavedStarGiftChat",
           "inputSavedStarGiftSlug",
           "inputSavedStarGiftUser",
@@ -614,6 +684,11 @@
           "inputSecureFileLocation",
           "inputSecureFileUploaded",
           "inputSecureValue",
+          "inputSendMessageRichMessageDraftAction",
+          "inputShareThemeGift",
+          "inputSimBindDiagnosticEvent",
+          "inputSimBindDiagnosticSubscription",
+          "inputSimInfo",
           "inputSingleMedia",
           "inputStarGiftAuction",
           "inputStarGiftAuctionSlug",
@@ -646,6 +721,7 @@
           "inputTheme",
           "inputThemeSettings",
           "inputThemeSlug",
+          "inputTonConnectOauthSession",
           "inputUser",
           "inputUserEmpty",
           "inputUserFromMessage",
@@ -653,11 +729,18 @@
           "inputWallPaper",
           "inputWallPaperNoFile",
           "inputWallPaperSlug",
+          "inputWalletCardSticker",
+          "inputWalletImported",
+          "inputWalletNew",
           "inputWebDocument",
           "inputWebFileAudioAlbumThumbLocation",
           "inputWebFileGeoPointLocation",
           "inputWebFileLocation",
           "invoice",
+          "joinChatBotResultApproved",
+          "joinChatBotResultDeclined",
+          "joinChatBotResultQueued",
+          "joinChatBotResultWebView",
           "jsonArray",
           "jsonBool",
           "jsonNull",
@@ -666,22 +749,10 @@
           "jsonObjectValue",
           "jsonString",
           "keyboardButton",
-          "keyboardButtonBuy",
-          "keyboardButtonCallback",
-          "keyboardButtonCopy",
-          "keyboardButtonGame",
-          "keyboardButtonRequestGeoLocation",
-          "keyboardButtonRequestPeer",
-          "keyboardButtonRequestPhone",
-          "keyboardButtonRequestPoll",
           "keyboardButtonRow",
-          "keyboardButtonSimpleWebView",
           "keyboardButtonStyle",
-          "keyboardButtonSwitchInline",
-          "keyboardButtonUrl",
-          "keyboardButtonUrlAuth",
-          "keyboardButtonUserProfile",
-          "keyboardButtonWebView",
+          "keyboardInlineButton",
+          "keyboardInlineButtonRow",
           "labeledPrice",
           "langPackDifference",
           "langPackLanguage",
@@ -700,6 +771,8 @@
           "message",
           "messageActionBoostApply",
           "messageActionBotAllowed",
+          "messageActionBotInvite",
+          "messageActionChangeCommunity",
           "messageActionChangeCreator",
           "messageActionChannelCreate",
           "messageActionChannelMigrateFrom",
@@ -711,6 +784,7 @@
           "messageActionChatEditTitle",
           "messageActionChatJoinedByLink",
           "messageActionChatJoinedByRequest",
+          "messageActionChatJoinedViaCommunity",
           "messageActionChatMigrateTo",
           "messageActionConferenceCall",
           "messageActionContactSignUp",
@@ -724,6 +798,7 @@
           "messageActionGiftTon",
           "messageActionGiveawayLaunch",
           "messageActionGiveawayResults",
+          "messageActionGramTransfer",
           "messageActionGroupCall",
           "messageActionGroupCallScheduled",
           "messageActionHistoryClear",
@@ -732,6 +807,7 @@
           "messageActionNewCreatorPending",
           "messageActionNoForwardsRequest",
           "messageActionNoForwardsToggle",
+          "messageActionNoPaidMessagesTokenUsed",
           "messageActionPaidMessagesPrice",
           "messageActionPaidMessagesRefunded",
           "messageActionPaymentRefunded",
@@ -751,6 +827,7 @@
           "messageActionSetChatWallPaper",
           "messageActionSetMessagesTTL",
           "messageActionStarGift",
+          "messageActionStarGiftOnchainOffer",
           "messageActionStarGiftPurchaseOffer",
           "messageActionStarGiftPurchaseOfferDeclined",
           "messageActionStarGiftUnique",
@@ -763,6 +840,7 @@
           "messageActionTodoCompletions",
           "messageActionTopicCreate",
           "messageActionTopicEdit",
+          "messageActionWalletTonConnectRequest",
           "messageActionWebViewDataSent",
           "messageActionWebViewDataSentMe",
           "messageEmpty",
@@ -787,6 +865,7 @@
           "messageEntitySpoiler",
           "messageEntityStrike",
           "messageEntityTextUrl",
+          "messageEntityTonAddress",
           "messageEntityUnderline",
           "messageEntityUnknown",
           "messageEntityUrl",
@@ -812,6 +891,7 @@
           "messageMediaVenue",
           "messageMediaVideoStream",
           "messageMediaWebPage",
+          "messageMediaWidget",
           "messagePeerReaction",
           "messagePeerVote",
           "messagePeerVoteInputOption",
@@ -839,14 +919,18 @@
           "messages.botCallbackAnswer",
           "messages.botPreparedInlineMessage",
           "messages.botResults",
+          "messages.botWidgetQueryAnswer",
           "messages.channelMessages",
           "messages.chatAdminsWithInvites",
           "messages.chatFull",
           "messages.chatInviteImporters",
+          "messages.chatInviteJoinResultOk",
+          "messages.chatInviteJoinResultWebView",
           "messages.chats",
           "messages.chatsSlice",
           "messages.checkedHistoryImportPeer",
           "messages.composedMessageWithAI",
+          "messages.composedRichMessageWithAI",
           "messages.dhConfig",
           "messages.dhConfigNotModified",
           "messages.dialogFilters",
@@ -914,9 +998,12 @@
           "messages.stickersNotModified",
           "messages.transcribedAudio",
           "messages.translateResult",
+          "messages.translatedRichMessage",
           "messages.votesList",
           "messages.webPage",
           "messages.webPagePreview",
+          "messages.widgetPublicData",
+          "messages.widgetPublicDataNotModified",
           "missingInvitee",
           "monoForumDialog",
           "myBoost",
@@ -927,28 +1014,45 @@
           "notificationSoundRingtone",
           "notifyBroadcasts",
           "notifyChats",
+          "notifyCommunity",
           "notifyForumTopic",
           "notifyPeer",
           "notifyUsers",
           "null",
+          "onrampAvailability",
+          "onrampLimits",
+          "onrampMethodAvailability",
+          "onrampProviderInfo",
+          "onrampQuote",
+          "onrampSession",
           "outboxReadDate",
           "page",
           "pageBlockAnchor",
           "pageBlockAudio",
           "pageBlockAuthorDate",
           "pageBlockBlockquote",
+          "pageBlockBlockquoteBlocks",
+          "pageBlockButtonRow",
           "pageBlockChannel",
           "pageBlockCollage",
           "pageBlockCover",
           "pageBlockDetails",
           "pageBlockDivider",
+          "pageBlockDocument",
           "pageBlockEmbed",
           "pageBlockEmbedPost",
           "pageBlockFooter",
           "pageBlockHeader",
+          "pageBlockHeading1",
+          "pageBlockHeading2",
+          "pageBlockHeading3",
+          "pageBlockHeading4",
+          "pageBlockHeading5",
+          "pageBlockHeading6",
           "pageBlockKicker",
           "pageBlockList",
           "pageBlockMap",
+          "pageBlockMath",
           "pageBlockOrderedList",
           "pageBlockParagraph",
           "pageBlockPhoto",
@@ -959,9 +1063,11 @@
           "pageBlockSubheader",
           "pageBlockSubtitle",
           "pageBlockTable",
+          "pageBlockThinking",
           "pageBlockTitle",
           "pageBlockUnsupported",
           "pageBlockVideo",
+          "pageButton",
           "pageCaption",
           "pageListItemBlocks",
           "pageListItemText",
@@ -985,6 +1091,7 @@
           "payments.checkCanSendGiftResultOk",
           "payments.checkedGiftCode",
           "payments.connectedStarRefBots",
+          "payments.currencyRates",
           "payments.exportedInvoice",
           "payments.giveawayInfo",
           "payments.giveawayInfoResults",
@@ -1004,6 +1111,12 @@
           "payments.starGiftAuctionState",
           "payments.starGiftCollections",
           "payments.starGiftCollectionsNotModified",
+          "payments.starGiftDepositPayload",
+          "payments.starGiftOnchainFixedSalePayload",
+          "payments.starGiftOnchainOfferTx",
+          "payments.starGiftOnchainOfferTxInitState",
+          "payments.starGiftOnchainOfferTxMessage",
+          "payments.starGiftOnchainSalePayload",
           "payments.starGiftUpgradeAttributes",
           "payments.starGiftUpgradePreview",
           "payments.starGiftWithdrawalUrl",
@@ -1148,6 +1261,8 @@
           "requirementToContactPaidMessages",
           "requirementToContactPremium",
           "restrictionReason",
+          "richButtonStyle",
+          "richMessage",
           "savedDialog",
           "savedPhoneContact",
           "savedReactionTag",
@@ -1203,6 +1318,8 @@
           "sendMessageRecordAudioAction",
           "sendMessageRecordRoundAction",
           "sendMessageRecordVideoAction",
+          "sendMessageRichMessageDraftAction",
+          "sendMessageStopDraftAction",
           "sendMessageTextDraftAction",
           "sendMessageTypingAction",
           "sendMessageUploadAudioAction",
@@ -1210,6 +1327,12 @@
           "sendMessageUploadPhotoAction",
           "sendMessageUploadRoundAction",
           "sendMessageUploadVideoAction",
+          "shareThemeBackdropOption",
+          "shareThemeBackdrops",
+          "shareThemeBackdropsNotModified",
+          "shareThemeDefault",
+          "shareThemeEmojiBackdrop",
+          "shareThemeGift",
           "shippingOption",
           "smsJob",
           "smsjobs.eligibleToJoin",
@@ -1324,19 +1447,35 @@
           "storyViews",
           "suggestedPost",
           "textAnchor",
+          "textAutoEmail",
+          "textAutoPhone",
+          "textAutoUrl",
+          "textBankCard",
           "textBold",
+          "textBotCommand",
+          "textButton",
+          "textCashtag",
           "textConcat",
+          "textCustomEmoji",
+          "textDate",
+          "textDiff",
           "textEmail",
           "textEmpty",
           "textFixed",
+          "textHashtag",
           "textImage",
           "textItalic",
           "textMarked",
+          "textMath",
+          "textMention",
+          "textMentionName",
           "textPhone",
           "textPlain",
+          "textSpoiler",
           "textStrike",
           "textSubscript",
           "textSuperscript",
+          "textTonAddress",
           "textUnderline",
           "textUrl",
           "textWithEntities",
@@ -1346,6 +1485,12 @@
           "todoCompletion",
           "todoItem",
           "todoList",
+          "tonConnectManifest",
+          "tonConnectNextEventId",
+          "tonConnectRequest",
+          "tonConnectSession",
+          "toncenter.apiResponse",
+          "toncenter.streamingUrl",
           "topPeer",
           "topPeerCategoryBotsApp",
           "topPeerCategoryBotsGuestChat",
@@ -1358,6 +1503,7 @@
           "topPeerCategoryGroups",
           "topPeerCategoryPeers",
           "topPeerCategoryPhoneCalls",
+          "transcriptionModel",
           "true",
           "updateAiComposeTones",
           "updateAttachMenuBots",
@@ -1377,11 +1523,17 @@
           "updateBotMessageReactions",
           "updateBotNewBusinessMessage",
           "updateBotPrecheckoutQuery",
+          "updateBotProfileWidget",
+          "updateBotProfileWidgetData",
+          "updateBotProfileWidgetQuery",
           "updateBotPurchasedPaidMedia",
           "updateBotShippingQuery",
+          "updateBotStarsSubscription",
           "updateBotStopped",
           "updateBotWebhookJSON",
           "updateBotWebhookJSONQuery",
+          "updateBotWidgetCopyQuery",
+          "updateBotWidgetQuery",
           "updateBusinessBotCallbackQuery",
           "updateChannel",
           "updateChannelAvailableMessages",
@@ -1406,6 +1558,7 @@
           "updateContactsReset",
           "updateDcOptions",
           "updateDeleteChannelMessages",
+          "updateDeleteEphemeralMessages",
           "updateDeleteGroupCallMessages",
           "updateDeleteMessages",
           "updateDeleteQuickReply",
@@ -1418,13 +1571,17 @@
           "updateDialogUnreadMark",
           "updateDraftMessage",
           "updateEditChannelMessage",
+          "updateEditEphemeralMessage",
+          "updateEditForumTopic",
           "updateEditMessage",
           "updateEmojiGameInfo",
           "updateEncryptedChatTyping",
           "updateEncryptedMessagesRead",
           "updateEncryption",
+          "updateEphemeralBotCallbackQuery",
           "updateFavedStickers",
           "updateFolderPeers",
+          "updateForYouSettings",
           "updateGeoLiveViewed",
           "updateGroupCall",
           "updateGroupCallChainBlocks",
@@ -1433,6 +1590,8 @@
           "updateGroupCallMessage",
           "updateGroupCallParticipants",
           "updateInlineBotCallbackQuery",
+          "updateInlineBotWidgetQuery",
+          "updateJoinChatWebViewDecision",
           "updateLangPack",
           "updateLangPackTooLong",
           "updateLoginToken",
@@ -1442,11 +1601,14 @@
           "updateMessagePoll",
           "updateMessagePollVote",
           "updateMessageReactions",
+          "updateMessageWidgetData",
           "updateMonoForumNoPaidException",
           "updateMoveStickerSetToTop",
           "updateNewAuthorization",
+          "updateNewBotConnection",
           "updateNewChannelMessage",
           "updateNewEncryptedMessage",
+          "updateNewEphemeralMessage",
           "updateNewMessage",
           "updateNewQuickReply",
           "updateNewScheduledMessage",
@@ -1478,6 +1640,7 @@
           "updateReadChannelOutbox",
           "updateReadFeaturedEmojiStickers",
           "updateReadFeaturedStickers",
+          "updateReadFeed",
           "updateReadHistoryInbox",
           "updateReadHistoryOutbox",
           "updateReadMessagesContents",
@@ -1493,11 +1656,13 @@
           "updateSavedRingtones",
           "updateSentPhoneCode",
           "updateSentStoryReaction",
+          "updateSentWalletTransaction",
           "updateServiceNotification",
           "updateShort",
           "updateShortChatMessage",
           "updateShortMessage",
           "updateShortSentMessage",
+          "updateSimBindState",
           "updateSmsJob",
           "updateStarGiftAuctionState",
           "updateStarGiftAuctionUserState",
@@ -1511,12 +1676,19 @@
           "updateStoryID",
           "updateTheme",
           "updateTranscribedAudio",
+          "updateTranscribedAudioFile",
           "updateUser",
           "updateUserEmojiStatus",
           "updateUserName",
           "updateUserPhone",
           "updateUserStatus",
           "updateUserTyping",
+          "updateWalletGaslessInfo",
+          "updateWalletState",
+          "updateWalletTonConnectPendingDisconnect",
+          "updateWalletTonConnectSession",
+          "updateWebBrowserException",
+          "updateWebBrowserSettings",
           "updateWebPage",
           "updateWebViewResultSent",
           "updates",
@@ -1549,6 +1721,7 @@
           "userStatusOffline",
           "userStatusOnline",
           "userStatusRecently",
+          "userWallet",
           "username",
           "users.savedMusic",
           "users.savedMusicNotModified",
@@ -1559,12 +1732,55 @@
           "videoSize",
           "videoSizeEmojiMarkup",
           "videoSizeStickerMarkup",
+          "voipModel",
           "wallPaper",
           "wallPaperNoFile",
           "wallPaperSettings",
+          "wallet.card",
+          "wallet.cardSticker",
+          "wallet.encryptedSecretPhrasePart",
+          "wallet.existingBalance",
+          "wallet.holderDc",
+          "wallet.nftAttribute",
+          "wallet.nftItem",
+          "wallet.nftItems",
+          "wallet.proofChallenge",
+          "wallet.secretPhraseParts",
+          "wallet.tonConnectChallenge",
+          "wallet.tonConnectPending",
+          "wallet.tonConnectSessions",
+          "wallet.transactions",
+          "wallet.userAddresses",
+          "walletOnchainGiftActionBuy",
+          "walletOnchainGiftActionChangePrice",
+          "walletOnchainGiftActionDelist",
+          "walletOnchainGiftActionOfferAccept",
+          "walletOnchainGiftActionOfferCancel",
+          "walletOnchainGiftActionOfferCreate",
+          "walletOnchainGiftActionOfferDecline",
+          "walletOnchainGiftActionOfferExpire",
+          "walletOwnershipProof",
+          "walletStakingActionDeposit",
+          "walletStakingActionWithdraw",
+          "walletStakingActionWithdrawPending",
+          "walletStakingInfo",
+          "walletStakingPrepared",
+          "walletState",
+          "walletStateEmpty",
+          "walletTransaction",
+          "walletTransactionPeerAddress",
+          "walletTransactionPeerChannel",
+          "walletTransactionPeerOnchainGift",
+          "walletTransactionPeerOnramp",
+          "walletTransactionPeerStaking",
+          "walletTransactionPeerTelegramGift",
+          "walletTransactionPeerUnsupported",
+          "walletTransactionPeerUser",
+          "walletUserAddress",
           "webAuthorization",
           "webDocument",
           "webDocumentNoProxy",
+          "webDomainException",
           "webPage",
           "webPageAttributeAiComposeTone",
           "webPageAttributeStarGiftAuction",
@@ -1577,7 +1793,10 @@
           "webPageNotModified",
           "webPagePending",
           "webViewMessageSent",
-          "webViewResultUrl"
+          "webViewResultUrl",
+          "widgetQueryTypeData",
+          "widgetQueryTypeSentTransaction",
+          "widgetQueryTypeSignData"
         ]
       },
       {
@@ -1589,6 +1808,7 @@
           "account.changePhone",
           "account.checkUsername",
           "account.clearRecentEmojiStatuses",
+          "account.confirmBotConnection",
           "account.confirmPasswordEmail",
           "account.confirmPhone",
           "account.createBusinessChatLink",
@@ -1599,6 +1819,7 @@
           "account.deleteBusinessChatLink",
           "account.deletePasskey",
           "account.deleteSecureValue",
+          "account.deleteWebBrowserSettingsExceptions",
           "account.disablePeerConnectedBot",
           "account.editBusinessChatLink",
           "account.finishTakeoutSession",
@@ -1642,6 +1863,7 @@
           "account.getWallPaper",
           "account.getWallPapers",
           "account.getWebAuthorizations",
+          "account.getWebBrowserSettings",
           "account.initPasskeyRegistration",
           "account.initTakeoutSession",
           "account.installTheme",
@@ -1652,6 +1874,7 @@
           "account.reorderUsernames",
           "account.reportPeer",
           "account.reportProfilePhoto",
+          "account.reportSimBindDiagnostics",
           "account.resendPasswordEmail",
           "account.resetAuthorization",
           "account.resetNotifySettings",
@@ -1683,6 +1906,7 @@
           "account.toggleNoPaidMessagesException",
           "account.toggleSponsoredMessages",
           "account.toggleUsername",
+          "account.toggleWebBrowserSettingsException",
           "account.unregisterDevice",
           "account.updateBirthday",
           "account.updateBusinessAwayMessage",
@@ -1701,6 +1925,7 @@
           "account.updateStatus",
           "account.updateTheme",
           "account.updateUsername",
+          "account.updateWebBrowserSettings",
           "account.uploadRingtone",
           "account.uploadTheme",
           "account.uploadWallPaper",
@@ -1712,21 +1937,26 @@
           "aicompose.getToneExample",
           "aicompose.getTones",
           "aicompose.saveTone",
+          "aicompose.setChatStyle",
           "aicompose.updateTone",
           "auth.acceptLoginToken",
           "auth.bindTempAuthKey",
           "auth.cancelCode",
+          "auth.cancelWebTokenAuthorization",
           "auth.checkPaidAuth",
           "auth.checkPassword",
           "auth.checkRecoveryPassword",
           "auth.dropTempAuthKeys",
           "auth.exportAuthorization",
           "auth.exportLoginToken",
+          "auth.finishFirebasePnvLogin",
           "auth.finishPasskeyLogin",
+          "auth.firebasePnvSignUp",
           "auth.importAuthorization",
           "auth.importBotAuthorization",
           "auth.importLoginToken",
           "auth.importWebTokenAuthorization",
+          "auth.initFirebasePnvLogin",
           "auth.initPasskeyLogin",
           "auth.logOut",
           "auth.recoverPassword",
@@ -1740,6 +1970,7 @@
           "auth.signIn",
           "auth.signUp",
           "bots.addPreviewMedia",
+          "bots.addUsername",
           "bots.allowSendMessage",
           "bots.answerWebhookJSONQuery",
           "bots.canSendMessage",
@@ -1749,6 +1980,8 @@
           "bots.deletePreviewMedia",
           "bots.editAccessSettings",
           "bots.editPreviewMedia",
+          "bots.editProfileWidgetChatData",
+          "bots.editProfileWidgetData",
           "bots.exportBotToken",
           "bots.getAccessSettings",
           "bots.getAdminedBots",
@@ -1759,8 +1992,11 @@
           "bots.getPopularAppBots",
           "bots.getPreviewInfo",
           "bots.getPreviewMedias",
+          "bots.getProfileWidgetPublicData",
+          "bots.getProfileWidgetQueryAnswer",
           "bots.getRequestedWebViewButton",
           "bots.invokeWebViewCustomMethod",
+          "bots.removeUsername",
           "bots.reorderPreviewMedias",
           "bots.reorderUsernames",
           "bots.requestWebViewButton",
@@ -1771,7 +2007,9 @@
           "bots.setBotGroupDefaultAdminRights",
           "bots.setBotInfo",
           "bots.setBotMenuButton",
+          "bots.setBotSettings",
           "bots.setCustomVerification",
+          "bots.setJoinChatResults",
           "bots.toggleUserEmojiStatusPermission",
           "bots.toggleUsername",
           "bots.updateStarRefProgram",
@@ -1787,6 +2025,7 @@
           "channels.deleteParticipantHistory",
           "channels.editAdmin",
           "channels.editBanned",
+          "channels.editChannelNews",
           "channels.editLocation",
           "channels.editPhoto",
           "channels.editTitle",
@@ -1845,6 +2084,15 @@
           "chatlists.joinChatlistInvite",
           "chatlists.joinChatlistUpdates",
           "chatlists.leaveChatlist",
+          "communities.create",
+          "communities.getJoinedCommunities",
+          "communities.getParticipantJoinedChats",
+          "communities.getPeerLinkRequests",
+          "communities.toggleAllPeerLinkRequestApproval",
+          "communities.toggleCommunityCollapsedInDialogs",
+          "communities.toggleParticipantBanned",
+          "communities.togglePeerLink",
+          "communities.togglePeerLinkRequestApproval",
           "contacts.acceptContact",
           "contacts.addContact",
           "contacts.block",
@@ -1853,6 +2101,7 @@
           "contacts.deleteContacts",
           "contacts.editCloseFriends",
           "contacts.exportContactToken",
+          "contacts.exportNoPaidMessagesToken",
           "contacts.getBirthdays",
           "contacts.getBlocked",
           "contacts.getContactIDs",
@@ -1864,6 +2113,7 @@
           "contacts.getTopPeers",
           "contacts.importContactToken",
           "contacts.importContacts",
+          "contacts.importNoPaidMessagesToken",
           "contacts.resetSaved",
           "contacts.resetTopPeerRating",
           "contacts.resolvePhone",
@@ -1873,6 +2123,29 @@
           "contacts.toggleTopPeers",
           "contacts.unblock",
           "contacts.updateContactNote",
+          "ephemeral.deleteAllWelcomeMessages",
+          "ephemeral.deleteMessage",
+          "ephemeral.deleteWelcomeMessage",
+          "ephemeral.editMessage",
+          "ephemeral.getCallbackAnswer",
+          "ephemeral.getWelcomeMessages",
+          "ephemeral.reportMessage",
+          "ephemeral.sendMessage",
+          "feed.dislikePost",
+          "feed.getFeed",
+          "feed.getForYou",
+          "feed.getHiddenChannels",
+          "feed.getInterestCategories",
+          "feed.getSettings",
+          "feed.getSponsoredMessages",
+          "feed.likePost",
+          "feed.readFeed",
+          "feed.setChannelHidden",
+          "feed.setExpandedView",
+          "feed.setForYouSettings",
+          "feed.setInterestCategories",
+          "feed.setSelectedTab",
+          "feed.translatePosts",
           "folders.editPeerFolders",
           "fragment.getCollectibleInfo",
           "help.acceptTermsOfService",
@@ -1931,6 +2204,7 @@
           "messages.clearRecentStickers",
           "messages.clickSponsoredMessage",
           "messages.composeMessageWithAI",
+          "messages.composeRichMessageWithAI",
           "messages.createChat",
           "messages.createForumTopic",
           "messages.declineUrlAuth",
@@ -1962,8 +2236,11 @@
           "messages.editFactCheck",
           "messages.editForumTopic",
           "messages.editInlineBotMessage",
+          "messages.editInlineBotMessageWidgetData",
           "messages.editMessage",
+          "messages.editMessageWidgetData",
           "messages.editQuickReplyShortcut",
+          "messages.editWidgetData",
           "messages.exportChatInvite",
           "messages.faveSticker",
           "messages.forwardMessages",
@@ -1978,6 +2255,7 @@
           "messages.getAvailableReactions",
           "messages.getBotApp",
           "messages.getBotCallbackAnswer",
+          "messages.getBotWidgetQueryAnswer",
           "messages.getChatInviteImporters",
           "messages.getChats",
           "messages.getCommonChats",
@@ -2041,6 +2319,7 @@
           "messages.getRecentReactions",
           "messages.getRecentStickers",
           "messages.getReplies",
+          "messages.getRichMessage",
           "messages.getSavedDialogs",
           "messages.getSavedDialogsByID",
           "messages.getSavedGifs",
@@ -2051,23 +2330,29 @@
           "messages.getSearchCounters",
           "messages.getSearchResultsCalendar",
           "messages.getSearchResultsPositions",
+          "messages.getShareThemeBackdrops",
           "messages.getSplitRanges",
           "messages.getSponsoredMessages",
           "messages.getStickerSet",
           "messages.getStickers",
           "messages.getSuggestedDialogFilters",
           "messages.getTopReactions",
+          "messages.getTranscriptionLangs",
+          "messages.getTranscriptionModels",
           "messages.getUnreadMentions",
           "messages.getUnreadPollVotes",
           "messages.getUnreadReactions",
+          "messages.getVoipModels",
           "messages.getWebPage",
           "messages.getWebPagePreview",
+          "messages.getWidgetPublicData",
           "messages.hideAllChatJoinRequests",
           "messages.hideChatJoinRequest",
           "messages.hidePeerSettingsBar",
           "messages.importChatInvite",
           "messages.initHistoryImport",
           "messages.installStickerSet",
+          "messages.inviteUsersToBot",
           "messages.markDialogUnread",
           "messages.migrateChat",
           "messages.prolongWebView",
@@ -2090,13 +2375,16 @@
           "messages.reorderStickerSets",
           "messages.report",
           "messages.reportEncryptedSpam",
+          "messages.reportFeedEvents",
           "messages.reportMessagesDelivery",
           "messages.reportMusicListen",
+          "messages.reportNotSpam",
           "messages.reportReaction",
           "messages.reportReadMetrics",
           "messages.reportSpam",
           "messages.reportSponsoredMessage",
           "messages.requestAppWebView",
+          "messages.requestChatJoinWebView",
           "messages.requestEncryption",
           "messages.requestMainWebView",
           "messages.requestSimpleWebView",
@@ -2134,6 +2422,7 @@
           "messages.setBotGuestChatResult",
           "messages.setBotPrecheckoutResults",
           "messages.setBotShippingResults",
+          "messages.setBotWidgetQueryAnswer",
           "messages.setChatAvailableReactions",
           "messages.setChatTheme",
           "messages.setChatWallPaper",
@@ -2144,6 +2433,7 @@
           "messages.setHistoryTTL",
           "messages.setInlineBotResults",
           "messages.setInlineGameScore",
+          "messages.setShareTheme",
           "messages.setTyping",
           "messages.startBot",
           "messages.startHistoryImport",
@@ -2159,6 +2449,8 @@
           "messages.toggleSuggestedPostApproval",
           "messages.toggleTodoCompleted",
           "messages.transcribeAudio",
+          "messages.transcribeAudioFile",
+          "messages.translateRichMessage",
           "messages.translateText",
           "messages.uninstallStickerSet",
           "messages.unpinAllMessages",
@@ -2171,11 +2463,15 @@
           "messages.uploadImportedMedia",
           "messages.uploadMedia",
           "messages.viewSponsoredMessage",
+          "payments.acceptStarGiftOnchainOffer",
           "payments.applyGiftCode",
           "payments.assignAppStoreTransaction",
           "payments.assignPlayMarketTransaction",
           "payments.botCancelStarsSubscription",
+          "payments.buyStarGiftOnchain",
           "payments.canPurchaseStore",
+          "payments.cancelStarGiftOnchainOffer",
+          "payments.cancelStarGiftOnchainSale",
           "payments.changeStarsSubscription",
           "payments.checkCanSendGift",
           "payments.checkGiftCode",
@@ -2183,8 +2479,13 @@
           "payments.connectStarRefBot",
           "payments.convertStarGift",
           "payments.craftStarGift",
+          "payments.createOnrampSession",
           "payments.createStarGiftCollection",
+          "payments.declineStarGiftOnchainOffer",
+          "payments.deleteStarGift",
           "payments.deleteStarGiftCollection",
+          "payments.depositStarGift",
+          "payments.displayStarGift",
           "payments.editConnectedStarRefBot",
           "payments.exportInvoice",
           "payments.fulfillStarsSubscription",
@@ -2192,11 +2493,18 @@
           "payments.getConnectedStarRefBot",
           "payments.getConnectedStarRefBots",
           "payments.getCraftStarGifts",
+          "payments.getCurrencyRates",
           "payments.getGiveawayInfo",
+          "payments.getOnrampAvailability",
+          "payments.getOnrampBaseCurrencies",
+          "payments.getOnrampLimits",
+          "payments.getOnrampProviders",
+          "payments.getOnrampQuote",
           "payments.getPaymentForm",
           "payments.getPaymentReceipt",
           "payments.getPremiumGiftCodeOptions",
           "payments.getResaleStarGifts",
+          "payments.getResaleStarGiftsMerged",
           "payments.getSavedInfo",
           "payments.getSavedStarGift",
           "payments.getSavedStarGifts",
@@ -2228,14 +2536,18 @@
           "payments.saveStarGift",
           "payments.sendPaymentForm",
           "payments.sendStarGiftOffer",
+          "payments.sendStarGiftOnchainOffer",
           "payments.sendStarsForm",
           "payments.toggleChatStarGiftNotifications",
           "payments.toggleStarGiftsPinnedToTop",
           "payments.transferStarGift",
           "payments.updateStarGiftCollection",
+          "payments.updateStarGiftOnchainPrice",
           "payments.updateStarGiftPrice",
           "payments.upgradeStarGift",
           "payments.validateRequestedInfo",
+          "payments.withdrawStarGift",
+          "payments.withdrawStarsRevenueToWallet",
           "phone.acceptCall",
           "phone.checkGroupCall",
           "phone.confirmCall",
@@ -2348,6 +2660,8 @@
           "stories.togglePinned",
           "stories.togglePinnedToTop",
           "stories.updateAlbum",
+          "toncenter.getStreamingUrl",
+          "toncenter.performApiRequest",
           "updates.getChannelDifference",
           "updates.getDifference",
           "updates.getState",
@@ -2365,7 +2679,36 @@
           "users.getSavedMusicByID",
           "users.getUsers",
           "users.setSecureValueErrors",
-          "users.suggestBirthday"
+          "users.suggestBirthday",
+          "wallet.disableBackup",
+          "wallet.enableBackup",
+          "wallet.exportSecretPhrase",
+          "wallet.fetchEncryptedSecretPhrasePart",
+          "wallet.getBackupHolderDcs",
+          "wallet.getExistingWaltBalance",
+          "wallet.getGaslessInfo",
+          "wallet.getNfts",
+          "wallet.getProofChallenge",
+          "wallet.getStakingInfo",
+          "wallet.getState",
+          "wallet.getTransactions",
+          "wallet.getTransactionsByIDs",
+          "wallet.getTransactionsByMsgHash",
+          "wallet.getUserAddresses",
+          "wallet.replaceWallet",
+          "wallet.sendTransfer",
+          "wallet.setCardStickers",
+          "wallet.stake",
+          "wallet.tonConnectClaimRequest",
+          "wallet.tonConnectCloseSession",
+          "wallet.tonConnectCreateSession",
+          "wallet.tonConnectGetPending",
+          "wallet.tonConnectGetSessions",
+          "wallet.tonConnectNextEventId",
+          "wallet.tonConnectRegisterKey",
+          "wallet.tonConnectSubmitConnectResult",
+          "wallet.tonConnectSubmitResponse",
+          "wallet.unstake"
         ]
       },
       {
@@ -2403,6 +2746,7 @@
           "BotInlineResult",
           "BotMenuButton",
           "BotPreviewMedia",
+          "BotProfileWidget",
           "BotVerification",
           "BotVerifierSettings",
           "BusinessAwayMessage",
@@ -2416,6 +2760,7 @@
           "BusinessRecipients",
           "BusinessWeeklyOpen",
           "BusinessWorkHours",
+          "ButtonType",
           "CdnConfig",
           "CdnPublicKey",
           "ChannelAdminLogEvent",
@@ -2439,12 +2784,15 @@
           "ChatReactions",
           "ChatTheme",
           "CodeSettings",
+          "CommunityPeer",
+          "CommunityPeerRequest",
           "Config",
           "ConnectedBot",
           "ConnectedBotStarRef",
           "Contact",
           "ContactBirthday",
           "ContactStatus",
+          "CurrencyRate",
           "DataJSON",
           "DcOption",
           "DefaultHistoryTTL",
@@ -2468,13 +2816,19 @@
           "EncryptedChat",
           "EncryptedFile",
           "EncryptedMessage",
+          "EphemeralMessage",
           "Error",
           "ExportedChatInvite",
           "ExportedChatlistInvite",
           "ExportedContactToken",
           "ExportedMessageLink",
+          "ExportedNoPaidMessagesToken",
           "ExportedStoryLink",
           "FactCheck",
+          "FeedItem",
+          "FeedPosition",
+          "FeedSettings",
+          "FeedSourcesSettings",
           "FileHash",
           "Folder",
           "FolderPeer",
@@ -2495,7 +2849,9 @@
           "ImportedContact",
           "InlineBotSwitchPM",
           "InlineBotWebView",
+          "InlineButtonType",
           "InlineQueryPeerType",
+          "InputAiComposeStyle",
           "InputAiComposeTone",
           "InputAppEvent",
           "InputBotApp",
@@ -2520,6 +2876,8 @@
           "InputDocument",
           "InputEncryptedChat",
           "InputEncryptedFile",
+          "InputFeedEvent",
+          "InputFeedPost",
           "InputFile",
           "InputFileLocation",
           "InputFolderPeer",
@@ -2542,9 +2900,14 @@
           "InputPrivacyRule",
           "InputQuickReplyShortcut",
           "InputReplyTo",
+          "InputRichFile",
+          "InputRichMessage",
           "InputSavedStarGift",
           "InputSecureFile",
           "InputSecureValue",
+          "InputSimBindDiagnosticEvent",
+          "InputSimBindDiagnosticSubscription",
+          "InputSimInfo",
           "InputSingleMedia",
           "InputStarGiftAuction",
           "InputStarsTransaction",
@@ -2554,16 +2917,22 @@
           "InputStorePaymentPurpose",
           "InputTheme",
           "InputThemeSettings",
+          "InputTonConnectOauthSession",
           "InputUser",
           "InputWallPaper",
+          "InputWalletCardSticker",
+          "InputWalletReplacement",
           "InputWebDocument",
           "InputWebFileLocation",
           "Invoice",
           "JSONObjectValue",
           "JSONValue",
+          "JoinChatBotResult",
           "KeyboardButton",
           "KeyboardButtonRow",
           "KeyboardButtonStyle",
+          "KeyboardInlineButton",
+          "KeyboardInlineButtonRow",
           "LabeledPrice",
           "LangPackDifference",
           "LangPackLanguage",
@@ -2593,9 +2962,16 @@
           "NotificationSound",
           "NotifyPeer",
           "Null",
+          "OnrampAvailability",
+          "OnrampLimits",
+          "OnrampMethodAvailability",
+          "OnrampProviderInfo",
+          "OnrampQuote",
+          "OnrampSession",
           "OutboxReadDate",
           "Page",
           "PageBlock",
+          "PageButton",
           "PageCaption",
           "PageListItem",
           "PageListOrderedItem",
@@ -2653,6 +3029,8 @@
           "RequestedPeer",
           "RequirementToContact",
           "RestrictionReason",
+          "RichButtonStyle",
+          "RichMessage",
           "RichText",
           "SavedContact",
           "SavedDialog",
@@ -2674,6 +3052,9 @@
           "SecureValueType",
           "SendAsPeer",
           "SendMessageAction",
+          "ShareTheme",
+          "ShareThemeBackdropOption",
+          "ShareThemeBackdrops",
           "ShippingOption",
           "SmsJob",
           "SponsoredMessage",
@@ -2731,9 +3112,14 @@
           "TodoCompletion",
           "TodoItem",
           "TodoList",
+          "TonConnectManifest",
+          "TonConnectNextEventId",
+          "TonConnectRequest",
+          "TonConnectSession",
           "TopPeer",
           "TopPeerCategory",
           "TopPeerCategoryPeers",
+          "TranscriptionModel",
           "True",
           "Update",
           "Updates",
@@ -2742,17 +3128,28 @@
           "UserFull",
           "UserProfilePhoto",
           "UserStatus",
+          "UserWallet",
           "Username",
           "Vector t",
           "VideoSize",
+          "VoipModel",
           "WallPaper",
           "WallPaperSettings",
+          "WalletOnchainGiftAction",
+          "WalletOwnershipProof",
+          "WalletStakingAction",
+          "WalletState",
+          "WalletTransaction",
+          "WalletTransactionPeer",
+          "WalletUserAddress",
           "WebAuthorization",
           "WebDocument",
+          "WebDomainException",
           "WebPage",
           "WebPageAttribute",
           "WebViewMessageSent",
           "WebViewResult",
+          "WidgetQueryType",
           "account.AuthorizationForm",
           "account.Authorizations",
           "account.AutoDownloadSettings",
@@ -2776,15 +3173,18 @@
           "account.SavedRingtone",
           "account.SavedRingtones",
           "account.SentEmailCode",
+          "account.SimBindState",
           "account.Takeout",
           "account.Themes",
           "account.TmpPassword",
           "account.WallPapers",
           "account.WebAuthorizations",
+          "account.WebBrowserSettings",
           "aicompose.Tones",
           "auth.Authorization",
           "auth.CodeType",
           "auth.ExportedAuthorization",
+          "auth.FirebasePnvIntent",
           "auth.LoggedOut",
           "auth.LoginToken",
           "auth.PasskeyLoginOptions",
@@ -2807,6 +3207,8 @@
           "chatlists.ChatlistUpdates",
           "chatlists.ExportedChatlistInvite",
           "chatlists.ExportedInvites",
+          "communities.ParticipantJoinedChats",
+          "communities.PeerLinkRequests",
           "contacts.Blocked",
           "contacts.ContactBirthdays",
           "contacts.Contacts",
@@ -2816,6 +3218,13 @@
           "contacts.SponsoredPeers",
           "contacts.TopPeers",
           "double",
+          "ephemeral.WelcomeMessages",
+          "feed.FeedMessages",
+          "feed.ForYouFeed",
+          "feed.HiddenChannel",
+          "feed.HiddenChannels",
+          "feed.InterestCategories",
+          "feed.InterestCategory",
           "fragment.CollectibleInfo",
           "help.AppConfig",
           "help.AppUpdate",
@@ -2851,12 +3260,15 @@
           "messages.BotCallbackAnswer",
           "messages.BotPreparedInlineMessage",
           "messages.BotResults",
+          "messages.BotWidgetQueryAnswer",
           "messages.ChatAdminsWithInvites",
           "messages.ChatFull",
           "messages.ChatInviteImporters",
+          "messages.ChatInviteJoinResult",
           "messages.Chats",
           "messages.CheckedHistoryImportPeer",
           "messages.ComposedMessageWithAI",
+          "messages.ComposedRichMessageWithAI",
           "messages.DhConfig",
           "messages.DialogFilters",
           "messages.Dialogs",
@@ -2899,14 +3311,17 @@
           "messages.StickerSetInstallResult",
           "messages.Stickers",
           "messages.TranscribedAudio",
+          "messages.TranslatedRichMessage",
           "messages.TranslatedText",
           "messages.VotesList",
           "messages.WebPage",
           "messages.WebPagePreview",
+          "messages.WidgetPublicData",
           "payments.BankCardData",
           "payments.CheckCanSendGiftResult",
           "payments.CheckedGiftCode",
           "payments.ConnectedStarRefBots",
+          "payments.CurrencyRates",
           "payments.ExportedInvoice",
           "payments.GiveawayInfo",
           "payments.PaymentForm",
@@ -2919,6 +3334,11 @@
           "payments.StarGiftAuctionAcquiredGifts",
           "payments.StarGiftAuctionState",
           "payments.StarGiftCollections",
+          "payments.StarGiftDepositPayload",
+          "payments.StarGiftOnchainOfferTx",
+          "payments.StarGiftOnchainOfferTxInitState",
+          "payments.StarGiftOnchainOfferTxMessage",
+          "payments.StarGiftOnchainSalePayload",
           "payments.StarGiftUpgradeAttributes",
           "payments.StarGiftUpgradePreview",
           "payments.StarGiftWithdrawalUrl",
@@ -2964,6 +3384,8 @@
           "stories.StoryViews",
           "stories.StoryViewsList",
           "string",
+          "toncenter.ApiResponse",
+          "toncenter.StreamingUrl",
           "updates.ChannelDifference",
           "updates.Difference",
           "updates.State",
@@ -2972,7 +3394,24 @@
           "upload.WebFile",
           "users.SavedMusic",
           "users.UserFull",
-          "users.Users"
+          "users.Users",
+          "wallet.Card",
+          "wallet.CardSticker",
+          "wallet.EncryptedSecretPhrasePart",
+          "wallet.ExistingBalance",
+          "wallet.HolderDc",
+          "wallet.NftAttribute",
+          "wallet.NftItem",
+          "wallet.NftItems",
+          "wallet.ProofChallenge",
+          "wallet.SecretPhraseParts",
+          "wallet.StakingInfo",
+          "wallet.StakingPrepared",
+          "wallet.TonConnectChallenge",
+          "wallet.TonConnectPending",
+          "wallet.TonConnectSessions",
+          "wallet.Transactions",
+          "wallet.UserAddresses"
         ]
       }
     ]
@@ -2997,6 +3436,9 @@
           "description": "Offset from where to start computing SHA-256 hash"
         }
       }
+    },
+    "Page not found": {
+      "name": "Page not found"
     },
     "Updates": {
       "name": "Updates",
@@ -16370,159 +16812,6 @@
         }
       }
     },
-    "inputKeyboardButtonRequestPeer": {
-      "name": "inputKeyboardButtonRequestPeer",
-      "description": [
-        "Prompts the user to select and share one or more peers with the bot using messages.sendBotRequestedPeer¹.",
-        "Use this constructor to send a keyboardButtonRequestPeer¹ button in a reply keyboard² in a private chat.",
-        "See peer requests¹ for the full flow."
-      ],
-      "links": [
-        "https://core.telegram.org/method/messages.sendBotRequestedPeer",
-        "https://core.telegram.org/constructor/keyboardButtonRequestPeer",
-        "https://core.telegram.org/bots/features#keyboards",
-        "https://core.telegram.org/api/bots/buttons#peer-requests"
-      ],
-      "fields": {
-        "button_id": {
-          "name": "button_id",
-          "description": "Button ID, to be passed to messages.sendBotRequestedPeer¹.",
-          "links": [
-            "https://core.telegram.org/method/messages.sendBotRequestedPeer"
-          ]
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "max_quantity": {
-          "name": "max_quantity",
-          "description": "Maximum number of peers that can be chosen."
-        },
-        "name_requested": {
-          "name": "name_requested",
-          "description": "Set this flag to request the peer's name."
-        },
-        "peer_type": {
-          "name": "peer_type",
-          "description": "Filtering criteria to use for the peer selection list shown to the user. The list should display all existing peers of the specified type, and should also offer an option for the user to create and immediately use one or more (up to max_quantity) peers of the specified type, if needed."
-        },
-        "photo_requested": {
-          "name": "photo_requested",
-          "description": "Set this flag to request the peer's photo (if any)."
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "username_requested": {
-          "name": "username_requested",
-          "description": "Set this flag to request the peer's @username (if any)."
-        }
-      }
-    },
-    "inputKeyboardButtonUrlAuth": {
-      "name": "inputKeyboardButtonUrlAuth",
-      "description": [
-        "Button to request a user to authorize¹ via URL using Seamless Telegram Login².",
-        "Use this constructor to send a keyboardButtonUrlAuth¹ button in an inline keyboard²."
-      ],
-      "links": [
-        "https://core.telegram.org/method/messages.acceptUrlAuth",
-        "https://telegram.org/blog/privacy-discussions-web-bots#meet-seamless-web-bots",
-        "https://core.telegram.org/constructor/keyboardButtonUrlAuth",
-        "https://core.telegram.org/bots/features#inline-keyboards"
-      ],
-      "fields": {
-        "bot": {
-          "name": "bot",
-          "description": "Username of a bot, which will be used for user authorization. See Setting up a bot¹ for more details. If not specified, the current bot's username will be assumed. The url's domain must be the same as the domain linked with the bot. See Linking your domain to the bot² for more details.",
-          "links": [
-            "https://core.telegram.org/widgets/login#setting-up-a-bot",
-            "https://core.telegram.org/widgets/login#linking-your-domain-to-the-bot"
-          ]
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "fwd_text": {
-          "name": "fwd_text",
-          "description": "New text of the button in forwarded messages."
-        },
-        "request_write_access": {
-          "name": "request_write_access",
-          "description": "Set this flag to request the permission for your bot to send messages to the user."
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "url": {
-          "name": "url",
-          "description": "An HTTP URL to be opened with user authorization data added to the query string when the button is pressed. If the user refuses to provide authorization data, the original URL without information about the user will be opened. The data added is the same as described in Receiving authorization data¹.NOTE: You must always check the hash of the received data to verify the authentication and the integrity of the data as described in Checking authorization².",
-          "links": [
-            "https://core.telegram.org/widgets/login#receiving-authorization-data",
-            "https://core.telegram.org/widgets/login#checking-authorization"
-          ]
-        }
-      }
-    },
-    "inputKeyboardButtonUserProfile": {
-      "name": "inputKeyboardButtonUserProfile",
-      "description": [
-        "Button that links directly to a user profile",
-        "Use this constructor to send a keyboardButtonUserProfile¹ button in an inline keyboard²."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/keyboardButtonUserProfile",
-        "https://core.telegram.org/bots/features#inline-keyboards"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "user_id": {
-          "name": "user_id",
-          "description": "User ID"
-        }
-      }
-    },
     "inputMediaAreaChannelPost": {
       "name": "inputMediaAreaChannelPost",
       "description": [
@@ -19848,304 +20137,6 @@
         }
       }
     },
-    "keyboardButtonBuy": {
-      "name": "keyboardButtonBuy",
-      "description": [
-        "Button to buy a product",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients must start the payment flow for the attached invoice¹."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup",
-        "https://core.telegram.org/api/payments"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonCallback": {
-      "name": "keyboardButtonCallback",
-      "description": [
-        "Callback button",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients send data to the bot, optionally providing the user's 2FA SRP parameters¹ for identity verification, as described in callback queries²."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup",
-        "https://core.telegram.org/api/srp",
-        "https://core.telegram.org/api/bots/buttons#callback-queries"
-      ],
-      "fields": {
-        "data": {
-          "name": "data",
-          "description": "Callback data"
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "requires_password": {
-          "name": "requires_password",
-          "description": "Whether the user should verify his identity by entering his 2FA SRP parameters¹ to the messages.getBotCallbackAnswer² method. NOTE: telegram and the bot WILL NOT have access to the plaintext password, thanks to SRP³. This button is mainly used by the official @botfather⁴ bot, for verifying the user's identity before transferring ownership of a bot to another user.",
-          "links": [
-            "https://core.telegram.org/api/srp",
-            "https://core.telegram.org/method/messages.getBotCallbackAnswer",
-            "https://core.telegram.org/api/srp",
-            "https://t.me/botfather"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonCopy": {
-      "name": "keyboardButtonCopy",
-      "description": [
-        "Clipboard button",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients must copy copy_text to the clipboard."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup"
-      ],
-      "fields": {
-        "copy_text": {
-          "name": "copy_text",
-          "description": "The text that will be copied to the clipboard"
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Title of the button"
-        }
-      }
-    },
-    "keyboardButtonGame": {
-      "name": "keyboardButtonGame",
-      "description": [
-        "Button to start a game",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients must open the game¹ from the attached messageMediaGame² constructor by invoking messages.getBotCallbackAnswer³ with the game flag set, as described in Starting a game⁴."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup",
-        "https://core.telegram.org/constructor/game",
-        "https://core.telegram.org/constructor/messageMediaGame",
-        "https://core.telegram.org/method/messages.getBotCallbackAnswer",
-        "https://core.telegram.org/api/bots/games#starting-a-game"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonRequestGeoLocation": {
-      "name": "keyboardButtonRequestGeoLocation",
-      "description": [
-        "Button to request a user's geolocation",
-        "Available only in private chats, in reply keyboards¹.",
-        "When pressed, clients must request permission from the user to send the current user's geolocation to the chat, replying to the message that attached the replyKeyboardMarkup¹."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyKeyboardMarkup",
-        "https://core.telegram.org/constructor/replyKeyboardMarkup"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonRequestPeer": {
-      "name": "keyboardButtonRequestPeer",
-      "description": [
-        "Prompts the user to select and share one or more peers with the bot using messages.sendBotRequestedPeer¹",
-        "Available only in private chats, in reply keyboards¹.",
-        "See peer requests¹ for the full flow."
-      ],
-      "links": [
-        "https://core.telegram.org/method/messages.sendBotRequestedPeer",
-        "https://core.telegram.org/constructor/replyKeyboardMarkup",
-        "https://core.telegram.org/api/bots/buttons#peer-requests"
-      ],
-      "fields": {
-        "button_id": {
-          "name": "button_id",
-          "description": "Button ID, to be passed to messages.sendBotRequestedPeer¹.",
-          "links": [
-            "https://core.telegram.org/method/messages.sendBotRequestedPeer"
-          ]
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "max_quantity": {
-          "name": "max_quantity",
-          "description": "Maximum number of peers that can be chosen."
-        },
-        "peer_type": {
-          "name": "peer_type",
-          "description": "Filtering criteria to use for the peer selection list shown to the user. The list should display all existing peers of the specified type, and should also offer an option for the user to create and immediately use one or more (up to max_quantity) peers of the specified type, if needed."
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonRequestPhone": {
-      "name": "keyboardButtonRequestPhone",
-      "description": [
-        "Button to request a user's phone number",
-        "Available only in private chats, in reply keyboards¹.",
-        "When pressed, clients must request permission from the user to send the current user's contact to the chat, replying to the message that attached the replyKeyboardMarkup¹."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyKeyboardMarkup",
-        "https://core.telegram.org/constructor/replyKeyboardMarkup"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
-    "keyboardButtonRequestPoll": {
-      "name": "keyboardButtonRequestPoll",
-      "description": [
-        "Button to request a poll from the user",
-        "Available only in private chats, in reply keyboards¹.",
-        "When pressed, clients prompt the user to create and send a poll¹, replying to the message that attached the replyKeyboardMarkup². If quiz is set, the prompt must create a quiz poll."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyKeyboardMarkup",
-        "https://core.telegram.org/api/poll",
-        "https://core.telegram.org/constructor/replyKeyboardMarkup"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "quiz": {
-          "name": "quiz",
-          "description": "If set, only quiz polls can be sent"
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        }
-      }
-    },
     "keyboardButtonRow": {
       "name": "keyboardButtonRow",
       "description": [
@@ -20155,49 +20146,6 @@
         "buttons": {
           "name": "buttons",
           "description": "Bot or inline keyboard buttons"
-        }
-      }
-    },
-    "keyboardButtonSimpleWebView": {
-      "name": "keyboardButtonSimpleWebView",
-      "description": [
-        "Button to open a bot mini app¹ using messages.requestSimpleWebView², without sending user information to the web app.",
-        "Can only be sent or received as part of a reply keyboard, use keyboardButtonWebView¹ for inline keyboards.",
-        "When pressed, clients must open a Keyboard Button Mini App¹ using messages.requestSimpleWebView², passing url to messages.requestSimpleWebView³.url."
-      ],
-      "links": [
-        "https://core.telegram.org/api/bots/webapps",
-        "https://core.telegram.org/method/messages.requestSimpleWebView",
-        "https://core.telegram.org/constructor/keyboardButtonWebView",
-        "https://core.telegram.org/api/bots/webapps#keyboard-button-mini-apps",
-        "https://core.telegram.org/method/messages.requestSimpleWebView",
-        "https://core.telegram.org/method/messages.requestSimpleWebView"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "url": {
-          "name": "url",
-          "description": "Web app URL¹",
-          "links": [
-            "https://core.telegram.org/api/bots/webapps"
-          ]
         }
       }
     },
@@ -20234,220 +20182,6 @@
           "description": "The ID of a custom emoji¹ to be displayed before the button's label.",
           "links": [
             "https://core.telegram.org/api/custom-emoji"
-          ]
-        }
-      }
-    },
-    "keyboardButtonSwitchInline": {
-      "name": "keyboardButtonSwitchInline",
-      "description": [
-        "Button to switch the user to inline mode",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients must insert the bot's username and query into the chat input field, triggering an inline query¹.",
-        "If same_peer is set, clients use the current chat. Otherwise, clients prompt the user to select a chat, filtered by peer_types if specified."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup",
-        "https://core.telegram.org/api/bots/inline"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "peer_types": {
-          "name": "peer_types",
-          "description": "Filter to use when selecting chats."
-        },
-        "query": {
-          "name": "query",
-          "description": "The inline query to use"
-        },
-        "same_peer": {
-          "name": "same_peer",
-          "description": "If set, pressing the button will insert the bot's username and the specified inline query in the current chat's input field."
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button label"
-        }
-      }
-    },
-    "keyboardButtonUrl": {
-      "name": "keyboardButtonUrl",
-      "description": [
-        "URL button",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients open url, showing a confirmation prompt unless the URL is one of the internal URIs¹."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup",
-        "https://github.com/DrKLO/Telegram/blob/68d51749c4fcbaffa584829f23936565df55e08b/TMessagesProj/src/main/java/org/telegram/messenger/browser/Browser.java#L680"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button label"
-        },
-        "url": {
-          "name": "url",
-          "description": "URL"
-        }
-      }
-    },
-    "keyboardButtonUrlAuth": {
-      "name": "keyboardButtonUrlAuth",
-      "description": [
-        "Button to request a user to authorize via URL using Seamless Telegram Login¹. When the user clicks on such a button, messages.requestUrlAuth² should be called, providing the button_id and the ID of the container message. The returned urlAuthResultRequest³ object will contain more details about the authorization request (request_write_access if the bot would like to send messages to the user along with the username of the bot which will be used for user authorization). Finally, the user can choose to call messages.acceptUrlAuth⁴ to get a urlAuthResultAccepted⁵ with the URL to open instead of the url of this constructor, or a urlAuthResultDefault⁶, in which case the url of this constructor must be opened, instead. If the user refuses the authorization request but still wants to open the link, the url of this constructor must be used.",
-        "Available only in inline keyboards¹."
-      ],
-      "links": [
-        "https://telegram.org/blog/privacy-discussions-web-bots#meet-seamless-web-bots",
-        "https://core.telegram.org/method/messages.requestUrlAuth",
-        "https://core.telegram.org/constructor/urlAuthResultRequest",
-        "https://core.telegram.org/method/messages.acceptUrlAuth",
-        "https://core.telegram.org/constructor/urlAuthResultAccepted",
-        "https://core.telegram.org/constructor/urlAuthResultDefault",
-        "https://core.telegram.org/constructor/replyInlineMarkup"
-      ],
-      "fields": {
-        "button_id": {
-          "name": "button_id",
-          "description": "ID of the button to pass to messages.requestUrlAuth¹",
-          "links": [
-            "https://core.telegram.org/method/messages.requestUrlAuth"
-          ]
-        },
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "fwd_text": {
-          "name": "fwd_text",
-          "description": "New text of the button in forwarded messages."
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button label"
-        },
-        "url": {
-          "name": "url",
-          "description": "An HTTP URL to be opened with user authorization data added to the query string when the button is pressed. If the user refuses to provide authorization data, the original URL without information about the user will be opened. The data added is the same as described in Receiving authorization data¹.NOTE: Services must always check the hash of the received data to verify the authentication and the integrity of the data as described in Checking authorization².",
-          "links": [
-            "https://core.telegram.org/widgets/login#receiving-authorization-data",
-            "https://core.telegram.org/widgets/login#checking-authorization"
-          ]
-        }
-      }
-    },
-    "keyboardButtonUserProfile": {
-      "name": "keyboardButtonUserProfile",
-      "description": [
-        "Button that links directly to a user profile",
-        "Available only in inline keyboards¹.",
-        "When pressed, clients must open the profile of the user identified by user_id."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/replyInlineMarkup"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "user_id": {
-          "name": "user_id",
-          "description": "User ID"
-        }
-      }
-    },
-    "keyboardButtonWebView": {
-      "name": "keyboardButtonWebView",
-      "description": [
-        "Button to open a bot mini app¹ using messages.requestWebView², sending over user information after user confirmation.",
-        "Can only be sent or received as part of an inline keyboard, use keyboardButtonSimpleWebView¹ for reply keyboards.",
-        "When pressed, clients must open an Inline Button Mini App¹ using messages.requestWebView², passing url to messages.requestWebView³.url."
-      ],
-      "links": [
-        "https://core.telegram.org/api/bots/webapps",
-        "https://core.telegram.org/method/messages.requestWebView",
-        "https://core.telegram.org/constructor/keyboardButtonSimpleWebView",
-        "https://core.telegram.org/api/bots/webapps#inline-button-mini-apps",
-        "https://core.telegram.org/method/messages.requestWebView",
-        "https://core.telegram.org/method/messages.requestWebView"
-      ],
-      "fields": {
-        "flags": {
-          "name": "flags",
-          "description": "Flags, see TL conditional fields¹",
-          "links": [
-            "https://core.telegram.org/mtproto/TL-combinators#conditional-fields"
-          ]
-        },
-        "style": {
-          "name": "style",
-          "description": "Button style, see here »¹ for more info on button styles.",
-          "links": [
-            "https://core.telegram.org/api/bots/buttons#button-styles"
-          ]
-        },
-        "text": {
-          "name": "text",
-          "description": "Button text"
-        },
-        "url": {
-          "name": "url",
-          "description": "Web app url¹",
-          "links": [
-            "https://core.telegram.org/api/bots/webapps"
           ]
         }
       }
@@ -46463,6 +46197,9 @@
         "https://instantview.telegram.org"
       ]
     },
+    "Page not found": {
+      "name": "Page not found"
+    },
     "PageBlock": {
       "name": "PageBlock",
       "description": [
@@ -48909,6 +48646,9 @@
     }
   },
   "methods": {
+    "Page not found": {
+      "name": "Page not found"
+    },
     "account.acceptAuthorization": {
       "name": "account.acceptAuthorization",
       "description": [
@@ -82673,7 +82413,7 @@
       "description": "The current user is not in the channel."
     },
     "CHANNEL_PRIVATE": {
-      "code": 406,
+      "code": 400,
       "type": "CHANNEL_PRIVATE",
       "description": "You haven't joined this channel/supergroup."
     },
@@ -83968,7 +83708,7 @@
       "description": "The specified voice message is too long to be transcribed."
     },
     "MSG_WAIT_FAILED": {
-      "code": 400,
+      "code": 500,
       "type": "MSG_WAIT_FAILED",
       "description": "A waiting call returned an error."
     },
@@ -84243,7 +83983,7 @@
       "description": "You asked for the code too many times."
     },
     "PHONE_NUMBER_INVALID": {
-      "code": 406,
+      "code": 400,
       "type": "PHONE_NUMBER_INVALID",
       "description": "The phone number is invalid."
     },
@@ -84378,7 +84118,7 @@
       "description": "Precheckout failed, a detailed and localized description for the error will be emitted via an updateServiceNotification as specified here »."
     },
     "PREMIUM_ACCOUNT_REQUIRED": {
-      "code": 403,
+      "code": 400,
       "type": "PREMIUM_ACCOUNT_REQUIRED",
       "description": "A premium account is required to execute this action."
     },
@@ -85578,7 +85318,7 @@
       "description": "Bot-to-bot messaging is disabled because one of the two bots hasn't enabled the Bot to Bot setting in @BotFather."
     },
     "USER_CHANNELS_TOO_MUCH": {
-      "code": 403,
+      "code": 400,
       "type": "USER_CHANNELS_TOO_MUCH",
       "description": "One of the users you tried to add is already in too many channels/supergroups."
     },
@@ -85653,7 +85393,7 @@
       "description": "Cannot generate a link to stories posted by a peer without a username."
     },
     "USER_RESTRICTED": {
-      "code": 406,
+      "code": 403,
       "type": "USER_RESTRICTED",
       "description": "You're spamreported, you can't create channels or chats."
     },
