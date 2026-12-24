@@ -7604,50 +7604,53 @@
       "description": [
         "Channel/supergroup info",
         "When updating the local peer database¹, all fields from the newly received constructor take priority over the old constructor cached locally (including by removing fields that aren't set in the new constructor).",
-        "The only exception to the above rule is when the min flag is set, in which case only some fields must be applied, see here »¹ for the full list.",
         "See here »¹ for an implementation of the logic to use when updating the local channel peer database²."
       ],
       "links": [
         "https://core.telegram.org/api/peers",
-        "https://core.telegram.org/constructor/channel#merging-min-constructors",
         "https://github.com/tdlib/td/blob/077f71addad9db5d1a5692cc1255438793e75636/td/telegram/ChatManager.cpp#L9176",
         "https://core.telegram.org/api/peers"
       ],
       "fields": {
         "access_hash": {
           "name": "access_hash",
-          "description": "Access hash, see here »¹ for more info",
+          "description": "Access hash, see here »¹ for more infoIf the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers#access-hash"
+            "https://core.telegram.org/api/peers#access-hash",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "admin_rights": {
           "name": "admin_rights",
-          "description": "Admin rights of the user in this channel (see rights¹)",
+          "description": "Admin rights of the user in this channel (see rights¹)If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/rights"
+            "https://core.telegram.org/api/rights",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "autotranslation": {
           "name": "autotranslation",
-          "description": "If set, autotranslation¹ was enabled for all users by the admin of the channel, as specified here »².",
+          "description": "If set, autotranslation¹ was enabled for all users by the admin of the channel, as specified here »².If the min flag is set, this field must be ignored unless a constructor is cached, see here³ for more info.",
           "links": [
             "https://core.telegram.org/api/translation#autotranslation-for-channels",
-            "https://core.telegram.org/api/translation#autotranslation-for-channels"
+            "https://core.telegram.org/api/translation#autotranslation-for-channels",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "banned_rights": {
           "name": "banned_rights",
-          "description": "Banned rights of the user in this channel (see rights¹)",
+          "description": "Banned rights of the user in this channel (see rights¹)If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/rights"
+            "https://core.telegram.org/api/rights",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "bot_verification_icon": {
           "name": "bot_verification_icon",
-          "description": "Describes a bot verification icon »¹.",
+          "description": "Describes a bot verification icon »¹.If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/bots/verification"
+            "https://core.telegram.org/api/bots/verification",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "broadcast": {
@@ -7656,55 +7659,72 @@
         },
         "broadcast_messages_allowed": {
           "name": "broadcast_messages_allowed",
-          "description": "If set, this channel has an associated monoforum »¹, and its ID is specified in the linked_monoforum_id flag.",
+          "description": "If set, this channel has an associated monoforum »¹, and its ID is specified in the linked_monoforum_id flag.If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/monoforum"
+            "https://core.telegram.org/api/monoforum",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "call_active": {
           "name": "call_active",
-          "description": "Whether a group call or livestream is currently active"
+          "description": "Whether a group call or livestream is currently activeIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "call_not_empty": {
           "name": "call_not_empty",
-          "description": "Whether there's anyone in the group call or livestream"
+          "description": "Whether there's anyone in the group call or livestreamIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "color": {
           "name": "color",
-          "description": "The channel's accent color¹.",
+          "description": "The channel's accent color¹.If the min flag is set, this field must be ignored if a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/colors"
+            "https://core.telegram.org/api/colors",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "creator": {
           "name": "creator",
-          "description": "Whether the current user is the creator of this channel"
+          "description": "Whether the current user is the creator of this channelIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "date": {
           "name": "date",
-          "description": "Date when the user joined the supergroup/channel, or if the user isn't a member, its creation date"
+          "description": "Date when the user joined the supergroup/channel, or if the user isn't a member, its creation dateIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "default_banned_rights": {
           "name": "default_banned_rights",
-          "description": "Default chat rights (see rights¹)",
+          "description": "Default chat rights (see rights¹)If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/rights"
+            "https://core.telegram.org/api/rights",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "emoji_status": {
           "name": "emoji_status",
-          "description": "Emoji status¹",
+          "description": "Emoji status¹If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/emoji-status"
+            "https://core.telegram.org/api/emoji-status",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "fake": {
           "name": "fake",
-          "description": "If set, this supergroup/channel¹ was reported by many users as a fake or scam: be careful when interacting with it.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.",
+          "description": "If set, this supergroup/channel¹ was reported by many users as a fake or scam: be careful when interacting with it.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁴ for more info.",
           "links": [
             "https://core.telegram.org/api/channel",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "flags": {
@@ -7723,49 +7743,57 @@
         },
         "forum": {
           "name": "forum",
-          "description": "Whether this supergroup is a forum¹.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.",
+          "description": "Whether this supergroup is a forum¹.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁴ for more info.",
           "links": [
             "https://core.telegram.org/api/forum",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "forum_sidebar": {
           "name": "forum_sidebar",
-          "description": "If set, the topics of this forum »¹ should be displayed in a sidebar »², regardless of the value of forum_tabs.",
+          "description": "If set, the topics of this forum »¹ should be displayed in a sidebar »², regardless of the value of forum_tabs.If the min flag is set, this field must be ignored unless a constructor is cached, see here³ for more info.",
           "links": [
             "https://core.telegram.org/api/forum#forum-topics",
-            "https://core.telegram.org/api/forum#sidebar-forum-ui"
+            "https://core.telegram.org/api/forum#sidebar-forum-ui",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "forum_tabs": {
           "name": "forum_tabs",
-          "description": "If set, enables the tabbed forum UI »¹.",
+          "description": "If set, enables the tabbed forum UI »¹.If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/forum#tabbed-or-list-based-forum-ui"
+            "https://core.telegram.org/api/forum#tabbed-or-list-based-forum-ui",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "gigagroup": {
           "name": "gigagroup",
-          "description": "Whether this supergroup¹ is a gigagroupChanges to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.",
+          "description": "Whether this supergroup¹ is a gigagroupChanges to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁴ for more info.",
           "links": [
             "https://core.telegram.org/api/channel",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "has_geo": {
           "name": "has_geo",
-          "description": "Whether this chanel has a geoposition"
+          "description": "Whether this chanel has a geopositionIf the min flag is set, this field must be ignored unless a constructor is cached, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "has_link": {
           "name": "has_link",
-          "description": "Whether this channel has a linked discussion group »¹ (or this supergroup is a channel's discussion group). The actual ID of the linked channel/supergroup is contained in channelFull².linked_chat_id.Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.",
+          "description": "Whether this channel has a linked discussion group »¹ (or this supergroup is a channel's discussion group). The actual ID of the linked channel/supergroup is contained in channelFull².linked_chat_id.Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁵ for more info.",
           "links": [
             "https://core.telegram.org/api/discussion",
             "https://core.telegram.org/constructor/channelFull",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "id": {
@@ -7777,58 +7805,67 @@
         },
         "in_news": {
           "name": "in_news",
-          "description": "If set, the current user follows this channel only in the chronological feed »¹, and it must not be shown in the chat list.",
+          "description": "If set, the current user follows this channel only in the chronological feed »¹, and it must not be shown in the chat list.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/feed#channels-included-in-the-feed"
+            "https://core.telegram.org/api/feed#channels-included-in-the-feed",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "join_request": {
           "name": "join_request",
-          "description": "Whether a user's join request will have to be approved by administrators¹, toggle using channels.toggleJoinToSend²Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.",
+          "description": "Whether a user's join request will have to be approved by administrators¹, toggle using channels.toggleJoinToSend²Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁵ for more info.",
           "links": [
             "https://core.telegram.org/api/invites#join-requests",
             "https://core.telegram.org/method/channels.toggleJoinRequest",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "join_to_send": {
           "name": "join_to_send",
-          "description": "Whether a user needs to join the supergroup before they can send messages: can be false only for discussion groups »¹, toggle using channels.toggleJoinToSend²Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.",
+          "description": "Whether a user needs to join the supergroup before they can send messages: can be false only for discussion groups »¹, toggle using channels.toggleJoinToSend²Changes to this flag should invalidate the local channelFull³ cache for this channel/supergroup ID, see here »⁴ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁵ for more info.",
           "links": [
             "https://core.telegram.org/api/discussion",
             "https://core.telegram.org/method/channels.toggleJoinToSend",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "left": {
           "name": "left",
-          "description": "Whether the current user has left or is not a member of this channel"
+          "description": "Whether the current user has left or is not a member of this channelIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "level": {
           "name": "level",
-          "description": "Boost level¹.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.",
+          "description": "Boost level¹.Changes to this flag should invalidate the local channelFull² cache for this channel/supergroup ID, see here »³ for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁴ for more info.",
           "links": [
             "https://core.telegram.org/api/boost",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "linked_community_id": {
           "name": "linked_community_id",
-          "description": "ID of the community »¹ this supergroup or channel belongs to",
+          "description": "ID of the community »¹ this supergroup or channel belongs toIf the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/communities"
+            "https://core.telegram.org/api/communities",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "linked_monoforum_id": {
           "name": "linked_monoforum_id",
-          "description": "For channels with associated monoforums¹, the monoforum² ID. For Monoforums³, the ID of the associated channel.",
+          "description": "For channels with associated monoforums¹, the monoforum² ID. For Monoforums³, the ID of the associated channel.If the min flag is set, this field must be ignored unless a constructor is cached, see here⁴ for more info.",
           "links": [
             "https://core.telegram.org/api/monoforum",
             "https://core.telegram.org/api/monoforum",
-            "https://core.telegram.org/api/monoforum"
+            "https://core.telegram.org/api/monoforum",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "megagroup": {
@@ -7841,32 +7878,41 @@
         },
         "min": {
           "name": "min",
-          "description": "See min¹",
+          "description": "See min¹If set, this constructor must be merged into the cached constructor as described here².",
           "links": [
-            "https://core.telegram.org/api/min"
+            "https://core.telegram.org/api/min",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "monoforum": {
           "name": "monoforum",
-          "description": "If set, this is a monoforum »¹, and the ID of the associated channel is specified in the linked_monoforum_id.",
+          "description": "If set, this is a monoforum »¹, and the ID of the associated channel is specified in the linked_monoforum_id.If the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/monoforum"
+            "https://core.telegram.org/api/monoforum",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "noforwards": {
           "name": "noforwards",
-          "description": "Whether this channel or group is protected¹, thus does not allow forwarding messages from it",
+          "description": "Whether this channel or group is protected¹, thus does not allow forwarding messages from itIf the min flag is set, this field must be ignored unless a constructor is cached, see here² for more info.",
           "links": [
-            "https://telegram.org/blog/content-protection-delete-by-date-and-more"
+            "https://telegram.org/blog/content-protection-delete-by-date-and-more",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "participants_count": {
           "name": "participants_count",
-          "description": "Participant count"
+          "description": "Participant countIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "photo": {
           "name": "photo",
-          "description": "Profile photo"
+          "description": "Profile photoIf the min flag is set, this field must be ignored if a constructor is cached unless banned_rights.view_messages of the cached constructor is not set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "pinned_msg_id": {
           "name": "pinned_msg_id",
@@ -7877,9 +7923,10 @@
         },
         "profile_color": {
           "name": "profile_color",
-          "description": "The channel's profile color¹.",
+          "description": "The channel's profile color¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/colors"
+            "https://core.telegram.org/api/colors",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "restricted": {
@@ -7888,52 +7935,63 @@
         },
         "restriction_reason": {
           "name": "restriction_reason",
-          "description": "Contains the reason why access to this channel must be restricted.Changes to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.",
+          "description": "Contains the reason why access to this channel must be restricted.Changes to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here³ for more info.",
           "links": [
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "scam": {
           "name": "scam",
-          "description": "This channel/supergroup is probably a scamChanges to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.",
+          "description": "This channel/supergroup is probably a scamChanges to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here³ for more info.",
           "links": [
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "send_paid_messages_stars": {
           "name": "send_paid_messages_stars",
-          "description": "If set, this supergroup or monoforum¹ has enabled paid messages »², we might need to pay the specified amount of Stars³ to send messages to it, depending on the configured exceptions: check channelFull⁴.send_paid_messages_stars to see if the currently logged in user actually has to pay or not, see here »⁵ for the full flow (only set for the monoforum, not the associated channel).",
+          "description": "If set, this supergroup or monoforum¹ has enabled paid messages »², we might need to pay the specified amount of Stars³ to send messages to it, depending on the configured exceptions: check channelFull⁴.send_paid_messages_stars to see if the currently logged in user actually has to pay or not, see here »⁵ for the full flow (only set for the monoforum, not the associated channel).If the min flag is set, this field must be ignored unless a constructor is cached, see here⁶ for more info.",
           "links": [
             "https://core.telegram.org/api/monoforum",
             "https://core.telegram.org/api/paid-messages",
             "https://core.telegram.org/api/stars",
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/paid-messages"
+            "https://core.telegram.org/api/paid-messages",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "signature_profiles": {
           "name": "signature_profiles",
-          "description": "If set, messages sent by admins to this channel will link to the admin's profile (just like with groups)."
+          "description": "If set, messages sent by admins to this channel will link to the admin's profile (just like with groups).If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "signatures": {
           "name": "signatures",
-          "description": "Whether signatures are enabled (channels)"
+          "description": "Whether signatures are enabled (channels)If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "slowmode_enabled": {
           "name": "slowmode_enabled",
-          "description": "Whether slow mode is enabled for groups to prevent flood in chat.Changes to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.",
+          "description": "Whether slow mode is enabled for groups to prevent flood in chat.Changes to this flag should invalidate the local channelFull¹ cache for this channel/supergroup ID, see here »² for more info.If the min flag is set, this field must be ignored unless a constructor is cached, see here³ for more info.",
           "links": [
             "https://core.telegram.org/constructor/channelFull",
-            "https://core.telegram.org/api/peers#full-info-database"
+            "https://core.telegram.org/api/peers#full-info-database",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "stories_hidden": {
           "name": "stories_hidden",
-          "description": "Whether we have hidden all stories posted by this channel »¹.",
+          "description": "Whether we have hidden all stories posted by this channel »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/stories#hiding-stories-of-other-users"
+            "https://core.telegram.org/api/stories#hiding-stories-of-other-users",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "stories_hidden_min": {
@@ -7945,9 +8003,10 @@
         },
         "stories_max_id": {
           "name": "stories_max_id",
-          "description": "Summary of the channel or supergroup's active stories »¹.",
+          "description": "Summary of the channel or supergroup's active stories »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/stories#recent-story-summaries"
+            "https://core.telegram.org/api/stories#recent-story-summaries",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "stories_unavailable": {
@@ -7956,9 +8015,10 @@
         },
         "subscription_until_date": {
           "name": "subscription_until_date",
-          "description": "Expiration date of the Telegram Star subscription »¹ the current user has bought to gain access to this channel.",
+          "description": "Expiration date of the Telegram Star subscription »¹ the current user has bought to gain access to this channel.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/stars#star-subscriptions"
+            "https://core.telegram.org/api/stars#star-subscriptions",
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
           ]
         },
         "title": {
@@ -7967,15 +8027,24 @@
         },
         "username": {
           "name": "username",
-          "description": "Main active username."
+          "description": "Main active username.If the min flag is set, this field must be ignored unless a constructor is cached, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "usernames": {
           "name": "usernames",
-          "description": "Additional usernames"
+          "description": "Additional usernamesIf the min flag is set, this field must be ignored unless a constructor is cached, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         },
         "verified": {
           "name": "verified",
-          "description": "Is this channel verified by telegram?"
+          "description": "Is this channel verified by telegram?If the min flag is set, this field must be ignored unless a constructor is cached, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/channel#merging-min-constructors"
+          ]
         }
       }
     },
@@ -11421,41 +11490,46 @@
     "community": {
       "name": "community",
       "description": [
-        "Represents a community.",
-        "If the min flag is set, some fields must not be applied over the cached constructor, see here »¹ for the full list."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/community#merging-min-constructors"
+        "Represents a community."
       ],
       "fields": {
         "access_hash": {
           "name": "access_hash",
-          "description": "Access hash, see here »¹ for more info",
+          "description": "Access hash, see here »¹ for more infoIf the min flag is set, this field must be ignored if a constructor is cached unless access_hash of the cached constructor is not set, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers#access-hash"
+            "https://core.telegram.org/api/peers#access-hash",
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
           ]
         },
         "admin_rights": {
           "name": "admin_rights",
-          "description": "Rights of the current user, if they're an administrator of the community, see here »¹ for more info on the rights used in communities.",
+          "description": "Rights of the current user, if they're an administrator of the community, see here »¹ for more info on the rights used in communities.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/communities#managing-a-community"
+            "https://core.telegram.org/api/communities#managing-a-community",
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
           ]
         },
         "collapsed_in_dialogs": {
           "name": "collapsed_in_dialogs",
-          "description": "Whether all chats of the community are collapsed into a single row of the chat list »¹.",
+          "description": "Whether all chats of the community are collapsed into a single row of the chat list »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/communities#communities-in-the-chat-list"
+            "https://core.telegram.org/api/communities#communities-in-the-chat-list",
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
           ]
         },
         "creator": {
           "name": "creator",
-          "description": "Whether the current user is the creator of the community"
+          "description": "Whether the current user is the creator of the communityIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
+          ]
         },
         "date": {
           "name": "date",
-          "description": "Date when the user joined the community, or when the community was created if the user is not a member"
+          "description": "Date when the user joined the community, or when the community was created if the user is not a memberIf the min flag is set, this field must be ignored if a constructor is cached unless date of the cached constructor is not set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
+          ]
         },
         "default_banned_rights": {
           "name": "default_banned_rights",
@@ -11484,13 +11558,17 @@
         },
         "left": {
           "name": "left",
-          "description": "If set, the current user is not a member of any chat of the community"
+          "description": "If set, the current user is not a member of any chat of the communityIf the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
+          ]
         },
         "min": {
           "name": "min",
-          "description": "See min »¹",
+          "description": "See min »¹If set, this constructor must be merged into the cached constructor as described here².",
           "links": [
-            "https://core.telegram.org/api/min"
+            "https://core.telegram.org/api/min",
+            "https://core.telegram.org/constructor/community#merging-min-constructors"
           ]
         },
         "photo": {
@@ -12441,7 +12519,7 @@
           "name": "spam",
           "description": "Whether this private chat was automatically marked as spam »¹.",
           "links": [
-            "https://core.telegram.org/api/spam-dialogs"
+            "https://core.telegram.org/api/action-bar#marked-as-spam"
           ]
         },
         "top_message": {
@@ -15041,12 +15119,10 @@
     "groupCall": {
       "name": "groupCall",
       "description": [
-        "Describes a group call¹.",
-        "If the min flag is set, this is a partial constructor that must be merged into a previously cached non-min constructor, see here »¹ for more info."
+        "Describes a group call¹."
       ],
       "links": [
-        "https://core.telegram.org/api/group-calls",
-        "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+        "https://core.telegram.org/api/group-calls"
       ],
       "fields": {
         "access_hash": {
@@ -15055,35 +15131,44 @@
         },
         "can_change_join_muted": {
           "name": "can_change_join_muted",
-          "description": "Whether the current user can change the value of the join_muted flag using phone.toggleGroupCallSettings¹. Must be ignored if the min flag is set.",
+          "description": "Whether the current user can change the value of the join_muted flag using phone.toggleGroupCallSettings¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/method/phone.toggleGroupCallSettings"
+            "https://core.telegram.org/method/phone.toggleGroupCallSettings",
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
           ]
         },
         "can_change_messages_enabled": {
           "name": "can_change_messages_enabled",
-          "description": "Whether the current user may enable or disable the in-call message overlay »¹. Must be ignored if the min flag is set.",
+          "description": "Whether the current user may enable or disable the in-call message overlay »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/group-calls#in-call-messages"
+            "https://core.telegram.org/api/group-calls#in-call-messages",
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
           ]
         },
         "can_start_video": {
           "name": "can_start_video",
-          "description": "Whether you can start streaming video into the call. Must be ignored if the min flag is set."
+          "description": "Whether you can start streaming video into the call."
         },
         "conference": {
           "name": "conference",
-          "description": "Whether this is an E2E conference call."
+          "description": "Whether this is an E2E conference call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "creator": {
           "name": "creator",
-          "description": "Whether the current user created this group call. Must be ignored if the min flag is set."
+          "description": "Whether the current user created this group call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "default_send_as": {
           "name": "default_send_as",
-          "description": "Default peer displayed as the author of live story comments and reactions »¹. Must be ignored if the min flag is set.",
+          "description": "Default peer displayed as the author of live story comments and reactions »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/group-calls#in-call-messages"
+            "https://core.telegram.org/api/group-calls#in-call-messages",
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
           ]
         },
         "flags": {
@@ -15099,18 +15184,22 @@
         },
         "invite_link": {
           "name": "invite_link",
-          "description": "Invitation link for a conference call »¹. Must be ignored if the min flag is set.",
+          "description": "Invitation link for a conference call »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/group-calls#conference-calls"
+            "https://core.telegram.org/api/group-calls#conference-calls",
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
           ]
         },
         "join_date_asc": {
           "name": "join_date_asc",
-          "description": "Specifies the ordering to use when locally sorting by date and displaying in the UI group call participants. Set only when the call is created and never changed afterwards, so it is not applied from a min constructor."
+          "description": "Specifies the ordering to use when locally sorting by date and displaying in the UI group call participants. Set only when the call is created and never changed afterwards."
         },
         "join_muted": {
           "name": "join_muted",
-          "description": "Whether the user should be muted upon joining the call. Must be ignored if the min flag is set."
+          "description": "Whether the user should be muted upon joining the call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "listeners_hidden": {
           "name": "listeners_hidden",
@@ -15128,7 +15217,10 @@
         },
         "min": {
           "name": "min",
-          "description": "Whether this is a partial constructor that must be merged into a previously cached non-min constructor, following the rules described above."
+          "description": "Whether this is a partial constructor.If set, this constructor must be merged into the cached constructor as described here¹.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "participants_count": {
           "name": "participants_count",
@@ -15155,7 +15247,10 @@
         },
         "schedule_start_subscribed": {
           "name": "schedule_start_subscribed",
-          "description": "Whether we subscribed to the scheduled call. Must be ignored if the min flag is set."
+          "description": "Whether we subscribed to the scheduled call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "send_paid_messages_stars": {
           "name": "send_paid_messages_stars",
@@ -15166,9 +15261,10 @@
         },
         "stream_dc_id": {
           "name": "stream_dc_id",
-          "description": "Media DC ID to use for RTMP stream requests »¹. Must be ignored if the min flag is set.",
+          "description": "Media DC ID to use for RTMP stream requests »¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/group-calls#downloading-media-chunks"
+            "https://core.telegram.org/api/group-calls#downloading-media-chunks",
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
           ]
         },
         "title": {
@@ -15177,11 +15273,17 @@
         },
         "unmuted_video_count": {
           "name": "unmuted_video_count",
-          "description": "Number of people currently streaming video into the call. Must be ignored if the min flag is set."
+          "description": "Number of people currently streaming video into the call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "unmuted_video_limit": {
           "name": "unmuted_video_limit",
-          "description": "Maximum number of people allowed to stream video into the call. Must be ignored if the min flag is set."
+          "description": "Maximum number of people allowed to stream video into the call.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCall#merging-min-constructors"
+          ]
         },
         "version": {
           "name": "version",
@@ -15298,12 +15400,10 @@
     "groupCallParticipant": {
       "name": "groupCallParticipant",
       "description": [
-        "Describes a group call participant and their current state, see applying group call updates »¹.",
-        "If the min flag is set, some information must be kept from the cached constructor, see here »¹ for more info."
+        "Describes a group call participant and their current state, see applying group call updates »¹."
       ],
       "links": [
-        "https://core.telegram.org/api/group-calls#applying-group-call-updates",
-        "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+        "https://core.telegram.org/api/group-calls#applying-group-call-updates"
       ],
       "fields": {
         "about": {
@@ -15312,7 +15412,10 @@
         },
         "active_date": {
           "name": "active_date",
-          "description": "When was this participant last active in the group call"
+          "description": "When was this participant last active in the group callIf the min flag is set, this field must be ignored unless active_date of the received constructor is not smaller than active_date of the cached constructor, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "can_self_unmute": {
           "name": "can_self_unmute",
@@ -15320,7 +15423,10 @@
         },
         "date": {
           "name": "date",
-          "description": "When did this participant join the group call"
+          "description": "When did this participant join the group callIf the min flag is set, this field must be ignored unless date of the received constructor is not smaller than date of the cached constructor, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "flags": {
           "name": "flags",
@@ -15339,7 +15445,10 @@
         },
         "min": {
           "name": "min",
-          "description": "If not set, the volume and muted_by_you fields can be safely used to overwrite locally cached information; otherwise, volume will contain valid information only if volume_by_admin is set both in the cache and in the received constructor."
+          "description": "Whether this is a partial constructor.If set, this constructor must be merged into the cached constructor as described here¹.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "muted": {
           "name": "muted",
@@ -15347,7 +15456,10 @@
         },
         "muted_by_you": {
           "name": "muted_by_you",
-          "description": "Whether this participant was muted by the current user"
+          "description": "Whether this participant was muted by the current userIf the min flag is set, this field must be ignored unless left of the received constructor is set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "paid_stars_total": {
           "name": "paid_stars_total",
@@ -15367,7 +15479,10 @@
         },
         "self": {
           "name": "self",
-          "description": "Whether this participant is the current user"
+          "description": "Whether this participant is the current userIf the min flag is set, this field must be ignored unless source of the cached constructor is not equal to source of the received constructor, or left of the received constructor is set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "source": {
           "name": "source",
@@ -15390,11 +15505,17 @@
         },
         "volume": {
           "name": "volume",
-          "description": "Volume, between 1 and 20000; 10000 represents 100% volume. If not set, the volume is set to 100%."
+          "description": "Volume, between 1 and 20000; 10000 represents 100% volume. If not set, the volume is set to 100%.If the min flag is set, this field must be ignored unless volume_by_admin of the cached constructor is set, or left of the received constructor is set, or volume_by_admin of the received constructor is not set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         },
         "volume_by_admin": {
           "name": "volume_by_admin",
-          "description": "Whether our volume can only changed by an admin"
+          "description": "Whether our volume can only changed by an adminIf the min flag is set, this field must be ignored unless volume_by_admin of the cached constructor is set, or left of the received constructor is set, or volume_by_admin of the received constructor is not set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/groupCallParticipant#merging-min-constructors"
+          ]
         }
       }
     },
@@ -27737,12 +27858,10 @@
     "messageReactions": {
       "name": "messageReactions",
       "description": [
-        "Message reactions »¹",
-        "If the min flag is set, some information must be kept from the cached constructor, see here »¹ for more info."
+        "Message reactions »¹"
       ],
       "links": [
-        "https://core.telegram.org/api/reactions",
-        "https://core.telegram.org/constructor/messageReactions#merging-min-constructors"
+        "https://core.telegram.org/api/reactions"
       ],
       "fields": {
         "can_see_list": {
@@ -27761,11 +27880,12 @@
         },
         "min": {
           "name": "min",
-          "description": "Similar to min¹ objects, used for message reaction »² constructors that are the same for all users so they don't have the reactions sent by the current user (you can use messages.getMessagesReactions³ to get the full reaction info).",
+          "description": "Similar to min¹ objects, used for message reaction »² constructors that are the same for all users so they don't have the reactions sent by the current user (you can use messages.getMessagesReactions³ to get the full reaction info).If set, this constructor must be merged into the cached constructor as described here⁴.",
           "links": [
             "https://core.telegram.org/api/min",
             "https://core.telegram.org/api/reactions",
-            "https://core.telegram.org/method/messages.getMessagesReactions"
+            "https://core.telegram.org/method/messages.getMessagesReactions",
+            "https://core.telegram.org/constructor/messageReactions#merging-min-constructors"
           ]
         },
         "reactions_as_tags": {
@@ -27777,17 +27897,24 @@
         },
         "recent_reactions": {
           "name": "recent_reactions",
-          "description": "List of recent peers and their reactions"
+          "description": "List of recent peers and their reactionsIf the min flag is set, the big field of each element of this field must be ignored if a constructor is cached unless min of the cached constructor is set; the unread field of each element of this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/messageReactions#merging-min-constructors"
+          ]
         },
         "results": {
           "name": "results",
-          "description": "Reactions"
+          "description": "ReactionsIf the min flag is set, the chosen_order field of each element of this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/messageReactions#merging-min-constructors"
+          ]
         },
         "top_reactors": {
           "name": "top_reactors",
-          "description": "Paid Telegram Star reactions leaderboard »¹ for this message.",
+          "description": "Paid Telegram Star reactions leaderboard »¹ for this message.If the min flag is set, each element of this field must be ignored unless my of the array element is not set, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/reactions#paid-reactions"
+            "https://core.telegram.org/api/reactions#paid-reactions",
+            "https://core.telegram.org/constructor/messageReactions#merging-min-constructors"
           ]
         }
       }
@@ -34069,7 +34196,7 @@
           "name": "spam",
           "description": "Whether this private chat was automatically marked as spam »¹.",
           "links": [
-            "https://core.telegram.org/api/spam-dialogs"
+            "https://core.telegram.org/api/action-bar#marked-as-spam"
           ]
         }
       }
@@ -35275,18 +35402,15 @@
     "pollResults": {
       "name": "pollResults",
       "description": [
-        "Results of poll",
-        "If the min flag is set, some information must be kept from the cached constructor, see here »¹ for more info."
-      ],
-      "links": [
-        "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
+        "Results of poll"
       ],
       "fields": {
         "can_view_stats": {
           "name": "can_view_stats",
-          "description": "Whether the current user can view detailed poll statistics »¹",
+          "description": "Whether the current user can view detailed poll statistics »¹If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/stats#poll-statistics"
+            "https://core.telegram.org/api/stats#poll-statistics",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
           ]
         },
         "flags": {
@@ -35298,17 +35422,19 @@
         },
         "has_unread_votes": {
           "name": "has_unread_votes",
-          "description": "Whether there are unread votes in this non-anonymous poll, see polls »¹",
+          "description": "Whether there are unread votes in this non-anonymous poll, see polls »¹If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/poll#unread-poll-votes"
+            "https://core.telegram.org/api/poll#unread-poll-votes",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
           ]
         },
         "min": {
           "name": "min",
-          "description": "Similar to min¹ objects, used for poll constructors that are the same for all users so they don't have the option chosen by the current user (you can use messages.getPollResults² to get the full poll results).",
+          "description": "Similar to min¹ objects, used for poll constructors that are the same for all users so they don't have the option chosen by the current user (you can use messages.getPollResults² to get the full poll results).If set, this constructor must be merged into the cached constructor as described here³.",
           "links": [
             "https://core.telegram.org/api/min",
-            "https://core.telegram.org/method/messages.getPollResults"
+            "https://core.telegram.org/method/messages.getPollResults",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
           ]
         },
         "recent_voters": {
@@ -35317,22 +35443,46 @@
         },
         "results": {
           "name": "results",
-          "description": "Poll results"
+          "description": "Poll resultsIf the min flag is set, the chosen field of each element of this field must be ignored; the recent_voters field of each element of this field must be ignored unless no constructor is cached and creator of the associated poll¹ is not set, or the associated poll² wasn't received and creator of the cached constructor is not set, or the associated poll³ wasn't received and hide_results_until_close of the cached constructor is not set, or the associated poll⁴ was received and hide_results_until_close of the associated poll⁵ is not set, or creator of the associated poll⁶ is not set and creator of the cached constructor is not set; the correct field of each element of this field must be ignored unless the associated poll⁷ was received and closed of the associated poll⁸ is set, see here⁹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
+          ]
         },
         "solution": {
           "name": "solution",
-          "description": "Explanation of quiz solution"
+          "description": "Explanation of quiz solutionIf the min flag is set, this field must be ignored unless the associated poll¹ was received and closed of the associated poll² is set, see here³ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
+          ]
         },
         "solution_entities": {
           "name": "solution_entities",
-          "description": "Message entities for styled text in quiz solution¹",
+          "description": "Message entities for styled text in quiz solution¹If the min flag is set, this field must be ignored unless the associated poll² was received and closed of the associated poll³ is set, see here⁴ for more info.",
           "links": [
-            "https://core.telegram.org/api/entities"
+            "https://core.telegram.org/api/entities",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
           ]
         },
         "solution_media": {
           "name": "solution_media",
-          "description": "Optional media attachment shown alongside the quiz solution explanation"
+          "description": "Optional media attachment shown alongside the quiz solution explanationIf the min flag is set, this field must be ignored unless the associated poll¹ was received and closed of the associated poll² is set, see here³ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/poll",
+            "https://core.telegram.org/constructor/pollResults#merging-min-constructors"
+          ]
         },
         "total_voters": {
           "name": "total_voters",
@@ -41534,19 +41684,18 @@
     "storyItem": {
       "name": "storyItem",
       "description": [
-        "Represents a story¹.",
-        "If the min flag is set, some information must be kept from the cached constructor, see here »¹ for more info."
+        "Represents a story¹."
       ],
       "links": [
-        "https://core.telegram.org/api/stories",
-        "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
+        "https://core.telegram.org/api/stories"
       ],
       "fields": {
         "albums": {
           "name": "albums",
-          "description": "Albums¹ this story is part of.",
+          "description": "Albums¹ this story is part of.If the min flag is set, this field must be ignored if a constructor is cached unless the story was posted by a user and the story wasn't posted by the current user, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/stories#story-albums"
+            "https://core.telegram.org/api/stories#story-albums",
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
           ]
         },
         "caption": {
@@ -41618,9 +41767,10 @@
         },
         "min": {
           "name": "min",
-          "description": "Full information about this story was omitted for space and performance reasons; use stories.getStoriesByID¹ to fetch full info about this story when and if needed.",
+          "description": "Full information about this story was omitted for space and performance reasons; use stories.getStoriesByID¹ to fetch full info about this story when and if needed.If set, this constructor must be merged into the cached constructor as described here².",
           "links": [
-            "https://core.telegram.org/method/stories.getStoriesByID"
+            "https://core.telegram.org/method/stories.getStoriesByID",
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
           ]
         },
         "music": {
@@ -41636,7 +41786,10 @@
         },
         "out": {
           "name": "out",
-          "description": "indicates whether we sent this story."
+          "description": "indicates whether we sent this story.If the min flag is set, this field must be ignored if a constructor is cached unless the story was posted by a user and the story wasn't posted by the current user, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
+          ]
         },
         "pinned": {
           "name": "pinned",
@@ -41644,9 +41797,10 @@
         },
         "privacy": {
           "name": "privacy",
-          "description": "Privacy rules¹ indicating who can and can't view this story",
+          "description": "Privacy rules¹ indicating who can and can't view this storyIf the min flag is set, this field must be ignored if a constructor is cached unless the story was posted by a user and the story wasn't posted by the current user, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/privacy"
+            "https://core.telegram.org/api/privacy",
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
           ]
         },
         "public": {
@@ -41659,11 +41813,17 @@
         },
         "sent_reaction": {
           "name": "sent_reaction",
-          "description": "The reaction we sent."
+          "description": "The reaction we sent.If the min flag is set, this field must be ignored if a constructor is cached unless the story was posted by a user and the story wasn't posted by the current user, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
+          ]
         },
         "views": {
           "name": "views",
-          "description": "View date and reaction information"
+          "description": "View date and reaction informationIf the min flag is set, this field must be ignored if a constructor is cached unless the story was posted by a user and the story wasn't posted by the current user, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/storyItem#merging-min-constructors"
+          ]
         }
       }
     },
@@ -48745,37 +48905,39 @@
       "description": [
         "Indicates info about a certain user.",
         "Unless specified otherwise, when updating the local peer database¹, all fields from the newly received constructor take priority over the old constructor cached locally (including by removing fields that aren't set in the new constructor).",
-        "See here »¹ for an implementation of the logic to use when updating the local user peer database².",
-        "If the min flag is set, some fields must not be applied over the cached constructor, see here »¹ for the full list."
+        "See here »¹ for an implementation of the logic to use when updating the local user peer database²."
       ],
       "links": [
         "https://core.telegram.org/api/peers",
         "https://github.com/tdlib/td/blob/73035e4a69ed26df563652de14aa9c4c86d23420/td/telegram/UserManager.cpp#L3106",
-        "https://core.telegram.org/api/peers",
-        "https://core.telegram.org/constructor/user#merging-min-constructors"
+        "https://core.telegram.org/api/peers"
       ],
       "fields": {
         "access_hash": {
           "name": "access_hash",
-          "description": "Access hash of the user, see here »¹ for more info.If this flag is set, when updating the local peer database², generate a virtual flag called min_access_hash, which is:- Set to true if min is set AND-- The phone flag is not set OR-- The phone flag is set and the associated phone number string is non-empty- Set to false otherwise.Then, apply both access_hash and min_access_hash to the local database if:- min_access_hash is false OR- min_access_hash is true AND-- There is no locally cached object for this user OR-- There is no access_hash in the local cache OR-- The cached object's min_access_hash is also trueIf the final merged object stored to the database has the min_access_hash field set to true, the related access_hash is only suitable to use in inputPeerPhotoFileLocation »³, to directly download the profile pictures⁴ of users, everywhere else a inputPeer*FromMessage constructor will have to be generated as specified here »⁵.Bots can also use min access hashes in some conditions, by passing 0 instead of the min access hash.",
+          "description": "Access hash of the user, see here »¹ for more info.If the virtual min_access_hash flag of the cached constructor (defined here »²) is set, the related access_hash is only suitable to use in inputPeerPhotoFileLocation »³, to directly download the profile pictures⁴ of users, everywhere else a inputPeer*FromMessage constructor will have to be generated as specified here »⁵.Bots can also use min access hashes in some conditions, by passing 0 instead of the min access hash.If the min flag is set, this field must be ignored if a constructor is cached unless access_hash of the cached constructor is not set, or min_access_hash of the cached constructor is set, or phone of the received constructor is equal to an empty string, see here⁶ for more info.",
           "links": [
             "https://core.telegram.org/api/peers#access-hash",
-            "https://core.telegram.org/api/peers",
+            "https://core.telegram.org#merging-min-constructors",
             "https://core.telegram.org/constructor/inputPeerPhotoFileLocation",
             "https://core.telegram.org/api/files",
-            "https://core.telegram.org/api/min"
+            "https://core.telegram.org/api/min",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "apply_min_photo": {
           "name": "apply_min_photo",
-          "description": "If set and min is set, the value of photo can be used to update the local database, see the documentation of that flag for more info."
+          "description": "If set and min is set, the value of photo can be used to update the local database, see the documentation of that flag for more info.If the min flag is set, this field must be ignored, see here¹ for more info.",
+          "links": [
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
+          ]
         },
         "attach_menu_enabled": {
           "name": "attach_menu_enabled",
-          "description": "Whether we installed the attachment menu web app¹ offered by this bot.When updating the local peer database², do not apply changes to this field if the min flag is set.",
+          "description": "Whether we installed the attachment menu web app¹ offered by this bot.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
             "https://core.telegram.org/api/bots/attach",
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "bot": {
@@ -48806,10 +48968,10 @@
         },
         "bot_can_edit": {
           "name": "bot_can_edit",
-          "description": "Whether we can edit the profile picture, name, about text and description of this bot because we own it.When updating the local peer database¹, do not apply changes to this field if the min flag is set.Changes to this flag (if min is not set) should invalidate the local userFull² cache for this user ID.",
+          "description": "Whether we can edit the profile picture, name, about text and description of this bot because we own it.Changes to this flag (if min is not set) should invalidate the local userFull¹ cache for this user ID.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers",
-            "https://core.telegram.org/constructor/userFull"
+            "https://core.telegram.org/constructor/userFull",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "bot_can_manage_bots": {
@@ -48897,10 +49059,10 @@
         },
         "close_friend": {
           "name": "close_friend",
-          "description": "Whether we marked this user as a close friend, see here » for more info¹.When updating the local peer database², do not apply changes to this field if the min flag is set.",
+          "description": "Whether we marked this user as a close friend, see here » for more info¹.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
             "https://core.telegram.org/api/privacy",
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "color": {
@@ -48912,9 +49074,9 @@
         },
         "contact": {
           "name": "contact",
-          "description": "Whether this user is a contactWhen updating the local peer database¹, do not apply changes to this field if the min flag is set.",
+          "description": "Whether this user is a contactIf the min flag is set, this field must be ignored, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "contact_require_premium": {
@@ -48945,9 +49107,9 @@
         },
         "first_name": {
           "name": "first_name",
-          "description": "First name.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set.",
+          "description": "First name.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "flags": {
@@ -48977,9 +49139,9 @@
         },
         "last_name": {
           "name": "last_name",
-          "description": "Last name.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set.",
+          "description": "Last name.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "linked_community_id": {
@@ -48991,30 +49153,31 @@
         },
         "min": {
           "name": "min",
-          "description": "See min¹",
+          "description": "See min¹If set, this constructor must be merged into the cached constructor as described here².",
           "links": [
-            "https://core.telegram.org/api/min"
+            "https://core.telegram.org/api/min",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "mutual_contact": {
           "name": "mutual_contact",
-          "description": "Whether this user is a mutual contact.When updating the local peer database¹, do not apply changes to this field if the min flag is set.",
+          "description": "Whether this user is a mutual contact.If the min flag is set, this field must be ignored, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "phone": {
           "name": "phone",
-          "description": "Phone number.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set.",
+          "description": "Phone number.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, or self of the received constructor is set and bot of the received constructor is not set, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "photo": {
           "name": "photo",
-          "description": "Profile picture of user.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The apply_min_photo flag is set OR-- The min flag of the locally cached user entry is set.",
+          "description": "Profile picture of user.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, or deleted of the received constructor is set, or deleted of the cached constructor is not set and apply_min_photo of the cached constructor is set, see here¹ for more info.",
           "links": [
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "premium": {
@@ -49063,26 +49226,25 @@
         },
         "status": {
           "name": "status",
-          "description": "Online status of user.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set OR-- The locally cached user entry is equal to userStatusEmpty².",
+          "description": "Online status of user.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, or the constructor of status of the cached constructor is equal to userStatusEmpty¹, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers",
-            "https://core.telegram.org/constructor/userStatusEmpty"
+            "https://core.telegram.org/constructor/userStatusEmpty",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "stories_hidden": {
           "name": "stories_hidden",
-          "description": "Whether we have hidden »¹ all active stories of this user.When updating the local peer database², do not apply changes to this field if the min flag is set.",
+          "description": "Whether we have hidden »¹ all active stories of this user.If the min flag is set, this field must be ignored, see here² for more info.",
           "links": [
             "https://core.telegram.org/api/stories#hiding-stories-of-other-users",
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "stories_max_id": {
           "name": "stories_max_id",
-          "description": "Summary of the user's active stories »¹.When updating the local peer database², do not apply changes to this field if the min flag of the incoming constructor is set.",
+          "description": "Summary of the user's active stories »¹.",
           "links": [
-            "https://core.telegram.org/api/stories#recent-story-summaries",
-            "https://core.telegram.org/api/peers"
+            "https://core.telegram.org/api/stories#recent-story-summaries"
           ]
         },
         "stories_unavailable": {
@@ -49095,18 +49257,18 @@
         },
         "username": {
           "name": "username",
-          "description": "Main active username.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set.Changes to this flag should invalidate the local userFull² cache for this user ID if the above conditions are respected and the bot_can_edit flag is also set.",
+          "description": "Main active username.Changes to this field (if applied) should invalidate the local userFull¹ cache for this user ID if the bot_can_edit flag is also set.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers",
-            "https://core.telegram.org/constructor/userFull"
+            "https://core.telegram.org/constructor/userFull",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "usernames": {
           "name": "usernames",
-          "description": "Additional usernames.When updating the local peer database¹, apply changes to this field only if:- The min flag is not set OR- The min flag is set AND-- The min flag of the locally cached user entry is set.Changes to this flag (if the above conditions are respected) should invalidate the local userFull² cache for this user ID.",
+          "description": "Additional usernames.Changes to this field (if applied) should invalidate the local userFull¹ cache for this user ID.If the min flag is set, this field must be ignored if a constructor is cached unless min of the cached constructor is set, see here² for more info.",
           "links": [
-            "https://core.telegram.org/api/peers",
-            "https://core.telegram.org/constructor/userFull"
+            "https://core.telegram.org/constructor/userFull",
+            "https://core.telegram.org/constructor/user#merging-min-constructors"
           ]
         },
         "verified": {
@@ -77983,7 +78145,7 @@
         "Indicate that a private chat automatically marked as spam »¹ isn't spam."
       ],
       "links": [
-        "https://core.telegram.org/api/spam-dialogs#removing-the-spam-mark"
+        "https://core.telegram.org/api/action-bar#removing-the-spam-mark"
       ],
       "parameters": {
         "peer": {
